@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Die dunklen Akten: Mitternachtswache II: Vampire, Werwölfe und Hexen für Erwachsene</title>
+<meta name="claude:search" content="Ein anspruchsvolles Rätselspiel für Erwachsene über Vampire, Werwölfe und Hexen in zehn Leveln. Man liest historische und literarische Fälle, prüft Quellen, knackt Chiffren und sammelt Siegel. Nachtszene mit rotem Mond und Wolf. Gehört zu einem Brettspiel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Titel;src:url(schrift-titel.woff2);font-display:swap}
+@font-face{font-family:Text;src:url(schrift-text.woff2);font-display:swap}
+@font-face{font-family:Text;font-weight:700;src:url(schrift-text-fett.woff2);font-display:swap}
+:root{color-scheme:dark;--n:#1f1417;--mo:#efdcc0;--ro:#b8262f;--gr:#2f8a6c;--bl:#5a6fa3;--d:#120a0c;--p:#3a2327}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--n);color:#f7f2e2;font:18px/1.55 Text,"Trebuchet MS",sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,.t{font-family:Titel,Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(40px,8vw,76px);color:var(--mo)}h2{font-size:32px}
+a{color:inherit}button,input{font:inherit}
+#v:focus{outline:none}
+.b{background:var(--ro);color:#fff;border:0;border-radius:10px;padding:11px 22px;min-height:46px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-block}
+.b.z{background:var(--p)}.b:hover{filter:brightness(1.12)}:focus-visible{outline:3px solid var(--mo);outline-offset:3px}
+.w{max-width:1080px;margin:auto;padding:0 18px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#start{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+#start .o{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden}
+#start .o>svg{pointer-events:none;display:block;width:100%;height:max(50vw,260px);margin-top:auto;flex:none}
+#start .in{position:relative;z-index:1;padding:26px 24px 10px;max-width:560px}
+#start p{margin:.2em 0 1em}
+#start .u{padding:14px 24px;background:var(--d);display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
+#druck{padding:14px 24px 16px;background:var(--p);display:flex;gap:10px;flex-wrap:wrap;align-items:center}#druck b{margin-right:8px}
+#druck a{background:var(--mo);color:var(--d);border-radius:9px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}#druck a:hover{background:#fff0dc}
+@media(min-width:1100px){#start .o{min-height:540px}#start .o>svg{position:absolute;bottom:0;left:0;height:50vw}#start .in{max-width:400px;margin-left:max(0px,calc(50vw - 880px))}#start h1{font-size:clamp(48px,5vw,64px);white-space:nowrap}}
+#team{border:2px solid var(--mo);background:var(--n);color:#fff;border-radius:10px;padding:9px 12px;width:230px;min-height:46px}
+.klee{font-family:Titel,serif;font-size:27px;color:var(--mo);display:inline-flex;align-items:center;gap:8px}
+</style>
+<section id="start"><div class="o"><div class="in"><h1>Die dunklen Akten</h1><p><b>Mitternachtswache II: Vampire, Werwölfe und Hexen für Erwachsene</b><br>Im Archiv von Schattenfels steht ein versiegelter Schrank. Zehn Akten, die niemand Kindern vorliest. Öffnet sie, prüft die Quellen, findet das letzte Wort.</p>
+<p><label for="team">Name oder Team</label><br><input id="team" maxlength="30" autocomplete="off" placeholder="z. B. Die Eulen"></p>
+<p><button class="b" id="los">Schrank öffnen</button></p></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="1200" height="600" fill="#1f1417"/><circle cx="61" cy="23" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="258" cy="106" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="455" cy="189" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="652" cy="2" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="849" cy="85" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="1046" cy="168" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="43" cy="251" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="240" cy="64" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="437" cy="147" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="634" cy="230" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="831" cy="43" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="1028" cy="126" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="25" cy="209" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="222" cy="22" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="419" cy="105" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="616" cy="188" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="813" cy="1" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="1010" cy="84" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="7" cy="167" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="204" cy="250" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="401" cy="63" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="598" cy="146" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="795" cy="229" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="992" cy="42" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="1189" cy="125" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="186" cy="208" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="383" cy="21" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="580" cy="104" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="777" cy="187" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="974" cy="0" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="1171" cy="83" r="1.2" fill="#efdcc0" opacity=".7"/><circle cx="168" cy="166" r="1.9" fill="#efdcc0" opacity=".7"/><circle cx="365" cy="249" r="2.5999999999999996" fill="#efdcc0" opacity=".7"/><circle cx="562" cy="62" r="1.2" fill="#efdcc0" opacity=".7"/>
+<g transform="translate(213 90) scale(.85)"><circle cx="520" cy="250" r="185" fill="#c9462f"/><g fill="#9f3222" opacity=".55"><circle cx="455" cy="190" r="26"/><circle cx="590" cy="170" r="16"/><circle cx="610" cy="300" r="34"/><circle cx="480" cy="330" r="18"/></g></g>
+<path d="M0 480 C150 410 260 450 380 490 C470 520 600 410 720 470 C880 540 1040 420 1200 470 V600 H0Z" fill="#3a2327"/>
+<g fill="#120a0c"><path d="M40 600 V480 L85.0 400 L130 480 V600 Z"/><path d="M135 600 V520 L170.0 410 L205 520 V600 Z"/><path d="M210 600 V450 L260.0 380 L310 450 V600 Z"/><path d="M690 600 V490 L730.0 400 L770 490 V600 Z"/><path d="M775 600 V525 L822.5 430 L870 525 V600 Z"/><path d="M960 600 V470 L1002.5 370 L1045 470 V600 Z"/><path d="M1050 600 V510 L1105.0 435 L1160 510 V600 Z"/><path d="M868 600 V340 L858 338 L905 230 L952 338 L942 340 V600 Z"/><g transform="translate(213 90) scale(.85)"><path d="M300 600 C360 560 420 480 520 472 C600 480 640 560 700 600Z"/><g transform="translate(432 300) scale(1.95)"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g>
+<g transform="translate(640 60) scale(.9)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g><g transform="translate(300 70) scale(.6)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g><g transform="translate(760 170) scale(.5)"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></g></g><rect x="62" y="510" width="13" height="18" fill="#efdcc0"/><rect x="94" y="510" width="13" height="18" fill="#efdcc0"/><rect x="62" y="555" width="13" height="18" fill="#efdcc0"/><rect x="160" y="545" width="13" height="18" fill="#efdcc0"/><rect x="230" y="485" width="13" height="18" fill="#efdcc0"/><rect x="270" y="485" width="13" height="18" fill="#efdcc0"/><rect x="270" y="535" width="13" height="18" fill="#efdcc0"/><rect x="714" y="520" width="13" height="18" fill="#efdcc0"/><rect x="738" y="560" width="13" height="18" fill="#efdcc0"/><rect x="799" y="545" width="13" height="18" fill="#efdcc0"/><rect x="832" y="545" width="13" height="18" fill="#efdcc0"/><rect x="986" y="505" width="13" height="18" fill="#efdcc0"/><rect x="1011" y="505" width="13" height="18" fill="#efdcc0"/><rect x="986" y="555" width="13" height="18" fill="#efdcc0"/><rect x="1078" y="535" width="13" height="18" fill="#efdcc0"/><rect x="1116" y="535" width="13" height="18" fill="#efdcc0"/><path d="M888 410 V378 a17 17 0 0 1 34 0 V410 Z" fill="#efdcc0"/><path d="M905 374 c-8 1 -9 9 -10 18 l-3 6 h26 l-3 -6 c-1 -9 -2 -17 -10 -18z" fill="#120a0c"/></svg></div>
+<nav id="druck" aria-label="Handbuch und Druckmaterial"><b>Zum Lesen und Ausdrucken</b><a href="https://ulrichschmalz-cloud.github.io/fit-in-dunkle-akten/Dunkle_Akten_Handbuch.pdf" target="_blank" rel="noopener">Handbuch</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-dunkle-akten/Dunkle_Akten_Spielplan_A3.pdf" target="_blank" rel="noopener">Spielplan A3</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-dunkle-akten/Dunkle_Akten_Spielplan_zum_Kleben_2xA4.pdf" target="_blank" rel="noopener">Spielplan 2 × A4</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-dunkle-akten/Dunkle_Akten_Spielmaterial.pdf" target="_blank" rel="noopener">Karten und Akten</a><a href="https://ulrichschmalz-cloud.github.io/fit-in-dunkle-akten/Dunkle_Akten_Praesentation.pptx" target="_blank" rel="noopener">Präsentation</a></nav>
+<div class="u"><span class="klee">Viel Erfolg! <svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="#58b894"><circle cx="13" cy="13" r="8"/><circle cx="27" cy="13" r="8"/><circle cx="13" cy="27" r="8"/><circle cx="27" cy="27" r="8"/></g><path d="M20 20 C22 30 26 34 32 38" stroke="#58b894" stroke-width="3" fill="none"/></svg></span><span>Ab 18 Jahren · enthält Gewalt, Folter, Sexualität, Tod und Hass als Themen · Ulrich Schmalz, StD</span></div></section>
+<style>
+#kopf{position:sticky;top:0;background:var(--d);z-index:5;padding:8px 0}
+#kopf .w{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+#kopf button{background:none;border:0;color:inherit;cursor:pointer;min-height:44px;padding:4px 6px;text-decoration:underline;text-underline-offset:4px}
+#angst{display:flex;gap:3px;align-items:center;margin-left:auto}#angst i{width:13px;height:20px;border-radius:3px;background:#5a3d41}#angst i.an{background:var(--ro)}
+#kerzen{margin-left:10px;display:inline-flex;gap:4px}
+#orte{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;padding:0;list-style:none}
+#orte button{width:100%;height:100%;background:var(--p);border:0;border-radius:16px 16px 6px 6px;color:inherit;padding:16px 12px;cursor:pointer;text-align:center;line-height:1.25}
+#orte button:hover{background:#50302f}#orte button[disabled]{opacity:.45;cursor:not-allowed}#orte svg{width:84px;display:block;margin:0 auto 8px}#orte small{display:block;margin-top:5px;font-size:15px}
+#orte .fertig{background:var(--mo);color:var(--d)}#orte .fertig:hover{background:#fff0dc}
+.siegel{display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:10px 0 20px}.siegel b{width:52px;height:58px;border-radius:50%;background:#5a3d41;display:grid;place-items:center;font:700 28px/1 Text,sans-serif}.siegel b.an{background:var(--ro)}.siegel small{font:13px/1 Text;display:block;text-align:center}
+</style>
+<main id="app" hidden><div id="kopf"><div class="w"><button data-go="karte">Archiv</button><button data-go="mittel">Mittel</button><button data-go="quellen">Quellen</button><div id="angst" role="img"></div><span id="kerzen"></span></div></div>
+<div class="w" id="v" style="padding-top:26px;padding-bottom:60px" tabindex="-1"></div></main>
+<style>
+.blatt{background:#fffdf4;color:#1f1417;border-radius:14px;padding:clamp(16px,4vw,34px);max-width:820px;margin:0 auto}
+.kopfz{display:flex;gap:18px;align-items:center;margin-bottom:16px}.kopfz svg{width:92px;flex:none}.kopfz p{margin:0}
+.blatt .txt p{margin:0 0 .9em;font-size:19px}.qu{font-size:15px;color:#65504d}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #c4b5b1;color:#1f1417;border-radius:10px;padding:11px 14px;margin:8px 0;min-height:48px;cursor:pointer}
+.opt:hover:not([disabled]){border-color:var(--bl)}.opt.gut{background:#d5efe4;border-color:var(--gr)}.opt.nein{background:#f8d9da;border-color:var(--ro)}.opt.sel{border-color:var(--bl);background:#e3e8f5}
+.zwei{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+.erk{background:#e6f3ee;border-radius:10px;padding:12px 16px;margin:14px 0}.erk.r{background:#f8e3e3}
+.stelle{cursor:pointer;border-radius:4px;background:none;border:0;padding:1px 3px;margin:0;color:inherit;font-size:20px;line-height:1.7}.stelle:hover{background:#e3e8f5}.stelle.gut{background:#bfe5d5;font-weight:700}
+.topf{display:flex;flex-wrap:wrap;gap:8px}.topf .opt{width:auto;flex:1 1 150px;text-align:center;font-weight:700}
+.zeile{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+#wort{text-transform:uppercase;letter-spacing:.08em;border:2px solid #1f1417;border-radius:10px;padding:9px 12px;background:#fff;color:#1f1417;width:230px;min-height:46px}
+.feld{position:relative;height:340px;background:var(--n);border-radius:12px;overflow:hidden;touch-action:manipulation}.feld button{position:absolute;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:0}.feld button::after{content:"";position:absolute;inset:13px;border-radius:50%;background:var(--mo)}.feld .fl{position:absolute;top:6px;left:0;width:74px}.feld .fe{position:absolute;top:0;right:0;width:64px;height:86px;background:var(--mo);border-radius:32px 0 0 0}
+.chat{background:#e3e8f5;border-radius:4px 16px 16px 16px;padding:11px 15px;margin:10px 0;max-width:90%}.chat.ich{background:#d5efe4;border-radius:16px 4px 16px 16px;margin-left:auto}
+.gsiegel{width:120px;height:134px;border-radius:50%;background:var(--ro);color:#fff;display:grid;place-items:center;font:700 74px/1 Text,sans-serif;margin:0 auto 8px;animation:da .5s}@keyframes da{from{transform:scale(2.2);opacity:0}}
+.lex{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}.lex li{background:#fffdf4;color:#1f1417;border-radius:10px;padding:12px 14px}.lex svg{vertical-align:-6px;margin-right:5px}.lex em{font-style:normal;font-size:15px;border-radius:5px;padding:1px 7px;color:#fff;background:var(--bl)}.lex .aE{background:var(--ro)}.lex .aH{background:#22694f}
+#glocke{width:min(300px,60vw);display:block;margin:0 auto;transform-origin:50% 8%}.laut{animation:l 1.1s ease-in-out 7}@keyframes l{0%,100%{transform:rotate(0)}25%{transform:rotate(16deg)}75%{transform:rotate(-16deg)}}
+@media(max-width:560px){.gaps{columns:2!important}#angst i{width:9px}.kopfz svg{width:66px}.opt{font-size:16px}}
+
+.stein{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:#e3dad6;border-radius:10px;padding:12px;margin:8px 0;color:#1f1417}
+.stein b{background:#fff;border-radius:5px;padding:4px 10px;font-size:1.45em;line-height:1.2}
+.key{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0;justify-content:center}
+.key span{border:1px solid #b5a5a1;border-radius:4px;padding:2px 6px;font-size:.88em;background:#fff;color:#1f1417}.key b{margin-right:5px;color:#b8262f}
+.klein{font-size:.88em;margin:4px 0}
+.regal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.regal span{background:#e2efe9;border-radius:6px 6px 14px 14px;padding:7px 12px;text-align:center;color:#1f1417}.regal i{display:block;font-style:normal;font-weight:700;color:#22694f;font-size:1.15em}
+.spiegel{background:#dfe5f2;border:5px solid #5a6fa3;border-radius:14px;padding:14px;margin:8px 0;text-align:center;color:#1f1417}.spiegel span{display:inline-block;transform:scaleX(-1);font-size:1.12em;font-weight:700}
+.tafel{display:grid;grid-template-columns:repeat(3,48px);gap:5px;justify-content:center;background:#6e5a58;border-radius:24px 30px 20px 34px;padding:14px;width:182px;margin:10px auto}.tafel b{background:#fff;color:#1f1417;border-radius:5px;height:44px;line-height:44px;text-align:center;font-size:1.4em}
+.gaps{columns:3;column-gap:18px;background:#f5e9d6;border-radius:8px;padding:12px 12px 12px 36px;margin:8px 0;color:#1f1417}.gaps li{font-size:1.1em;margin:2px 0}.gaps u{color:#b8262f}
+.proof{list-style:none;padding:0;margin:8px 0}.proof li{border-bottom:1px solid #d3c7c3;padding:4px 0}.proof b{display:inline-block;width:1.7em;text-align:center;background:#1f1417;color:#fff;border-radius:4px;margin-right:9px}
+.telegramm{background:#f5e9d6;border-radius:4px;padding:12px;text-align:center;font-size:1.15em;margin:8px 0;color:#1f1417}.telegramm b{white-space:nowrap;margin:0 4px}
+.quad{display:grid;grid-template-columns:repeat(6,34px);gap:3px;justify-content:center;margin:10px 0}.quad i{font-style:normal;font-weight:700;text-align:center;line-height:32px;color:#b8262f}.quad b{border:1px solid #9d8a86;background:#fff;height:32px;border-radius:3px}
+.vers{background:#f5e9d6;color:#1f1417;border-radius:8px;padding:10px 12px 10px 38px;margin:8px 0}
+.satz{background:#f5e9d6;color:#1f1417;border-radius:8px;padding:12px;text-align:center;font-family:Georgia,"DejaVu Serif",serif;font-size:1.25em;letter-spacing:.06em;margin:8px 0;font-weight:400}.satz b{font-weight:900}
+.clu{margin:8px 0;padding-left:26px}.clu li{margin:3px 0}
+.ana{columns:2;margin:8px 0;background:#f5e9d6;color:#1f1417;border-radius:8px;padding:10px 16px}.ana span{display:block;margin:3px 0}
+
+</style>
+<template id="tM"><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Weißdornpfahl</b> <em class="aV">Volksglaube</em><br>Er sollte Tote im Grab festhalten. In der Literatur wird er zur Waffe von Männern gegen begehrende Frauen.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Verbrennen vor der Stadt</b> <em class="aV">Volksglaube</em><br>So entledigt man sich der Philinnion. Feuer beendet Berührung, aber keine Trauer.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Einmauern</b> <em class="aE">aus Text und Theorie</em><br>Báthorys Haft wurde in der Legende zur Einmauerung bei lebendigem Leib.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Anagramm</b> <em class="aE">aus Text und Theorie</em><br>Carmilla, Millarca, Mircalla: Wer genau liest, enttarnt sie.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Kruzifix</b> <em class="aE">aus Text und Theorie</em><br>Bei Stoker wirkt es sogar in der Hand eines Protestanten, dem es peinlich ist.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><b>Totenbeschau</b> <em class="aE">aus Text und Theorie</em><br>1755 prüfte ein Arzt, was Dorfbewohner für Vampirspuren hielten.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Neun Jahre Fasten</b> <em class="aV">Volksglaube</em><br>Verzicht auf Menschenfleisch, dann kehrt laut Sage die Gestalt zurück.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Gürtel abschneiden</b> <em class="aV">Volksglaube</em><br>Ohne den Wolfsgürtel wird das Tier wieder Mensch. Gefunden hat man ihn nie.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Wolfsjagd</b> <em class="aV">Volksglaube</em><br>Nach Kriegen vermehrten sich Wölfe tatsächlich. Hier half das Jagen, nicht das Verbrennen.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Stadtmauer</b> <em class="aE">aus Text und Theorie</em><br>Platon warnt: Der gefährliche Wolf ist schon drinnen und wird bejubelt.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Verlorene Pfote</b> <em class="aE">aus Text und Theorie</em><br>Die Wunde am Tier findet sich am Menschen. Ein Erzählmotiv, das als Beweis galt.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><b>Melancholie-Diagnose</b> <em class="aE">aus Text und Theorie</em><br>Ärzte deuteten Wolfswahn schon in der Antike als Krankheit des Gemüts.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Schwamm und Spruch</b> <em class="aE">aus Text und Theorie</em><br>Panthias Zauber hält genau bis zum nächsten Bach.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Geweihtes Salz</b> <em class="aV">Volksglaube</em><br>Vom Hexenhammer empfohlen, um Richter zu schützen.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Bußfasten</b> <em class="aV">Volksglaube</em><br>Burchards Strafe für alle, die an die Hexenfahrt glauben.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Besen und Kreide</b> <em class="aV">Volksglaube</em><br>Zeichen an der Schwelle. Sie beruhigen, wer sie anbringt.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Hexensalbe</b> <em class="aE">aus Text und Theorie</em><br>Angeblich fliegt man damit. In den Akten steht sie oft, gefunden wurde sie selten.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Ablassbrief</b> <em class="aV">Volksglaube</em><br>Verkauft Trost gegen Geld und schützt vor gar nichts.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Verteidiger</b> <em class="aH">hilft wirklich</em><br>1485 in Innsbruck: Ein Anwalt zählt Verfahrensfehler auf, und alle kommen frei.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Gegenquelle</b> <em class="aH">hilft wirklich</em><br>Ein heimlicher Brief widerlegt ein amtliches Protokoll.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Offene Frage</b> <em class="aH">hilft wirklich</em><br>„Woran würdest du merken, dass du dich irrst?“</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Datierung</b> <em class="aH">hilft wirklich</em><br>Das Blutbad taucht erst 1729 auf. Manchmal genügt eine Jahreszahl.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Fürsprache</b> <em class="aH">hilft wirklich</em><br>Jemand stellt sich neben die Beschuldigte und bleibt stehen.</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#b8262f"><path d="M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#5a6fa3"><path d="M71 3 L53 15 L45 16 L33 8 L36 24 C28 34 25 46 21 57 C14 66 12 76 13 85 C8 83 5 78 4 71 C-1 83 5 92 16 92 H44 L40 86 C46 83 48 77 48 71 L53 92 H67 L62 85 C63 72 66 62 63 50 C62 44 63 40 67 34 L80 21 L76 17 L64 23 L75 8 Z"/><circle cx="53" cy="22" r="1.8" fill="#fff"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width=26 height=26 aria-hidden=true><g fill="#2f8a6c"><path d="M4 78 C20 70 30 68 34 66 L48 24 C52 12 64 8 80 16 C70 16 64 20 63 28 L70 66 C76 68 86 70 96 78 C70 90 30 90 4 78 Z"/><path d="M33 68 L36 58 C46 63 58 63 68 58 L70 67 C58 73 44 73 33 68 Z" fill="#fff" opacity=".85"/><rect x="47" y="59" width="10" height="11" fill="none" stroke="#1f1417" stroke-width="2.5"/></g></svg><b>Archiv</b> <em class="aH">hilft wirklich</em><br>Was aufbewahrt wird, kann später freisprechen.</li></template>
+<template id="tL"><h2>Quellen und Literatur der Fälle</h2><p><b>Apuleius: Der Goldene Esel oder Metamorphosen. Lateinisch-deutsch. Herausgegeben und übersetzt von Niklas Holzberg. Berlin/Boston: De Gruyter 2023 (Sammlung Tusculum).</b><br>ISBN 978-3-11-100058-9. Neueste zweisprachige Ausgabe des Romans, dazu der griechische Eselsroman. Derb, komisch, gelehrt. Zu Level 2.</p><p><b>Goethe, Johann Wolfgang: Die Braut von Corinth. In: Musen-Almanach für das Jahr 1798, hg. von Friedrich Schiller. Online bei Wikisource.</b><br>Der Erstdruck der Ballade, zweimal Korrektur gelesen und frei im Netz, deshalb ohne ISBN. Zu Level 3.</p><p><b>Kramer (Institoris), Heinrich: Der Hexenhammer. Malleus Maleficarum. Neu übertragen von Wolfgang Behringer, Günter Jerouschek und Werner Tschacher. München: dtv 2000 (dtv 30780).</b><br>ISBN 978-3-423-30780-2. Maßgebliche kommentierte Übersetzung mit ausführlicher Einleitung. Nur mit dieser Einordnung lesen. Zu Level 5.</p><p><b>Hasselbeck, Johannes; Zink, Robert: „So wirdt die gantze Burgerschafft verbrendt …“ Der Brief des Bamberger Bürgermeisters Johannes Junius aus dem Hexengefängnis 1628. Bamberg: Stadtarchiv Bamberg 2013.</b><br>ISBN 978-3-929341-36-2. Wissenschaftliche Edition des Briefes. Das eindringlichste Selbstzeugnis der deutschen Hexenprozesse. Zu Level 7.</p><p><b>Farin, Michael (Hg.): Heroine des Grauens. Elisabeth Báthory. München: Kirchheim 2008 (und früher).</b><br>ISBN 978-3-87410-038-0. Briefe, Zeugenaussagen und spätere Fantasien in einem Band. Zeigt, wie aus Akten Legende wird. Zu Level 8.</p><p><b>Le Fanu, Sheridan: Carmilla. Der weibliche Vampir. Übersetzt von Eike Schönfeld. Stuttgart: Klett-Cotta 2024 (Hobbit Presse).</b><br>ISBN 978-3-608-12343-2. Neue Übersetzung der Novelle, die vor „Dracula“ kam. Die ISBN gehört zur E-Book-Ausgabe. Zu Level 9.</p><p><b>Stoker, Bram: Dracula. Roman. Übersetzt von Ulrich Bossier. Ditzingen: Reclam 2020 (Reclam Taschenbuch 20352).</b><br>ISBN 978-3-15-020352-1. Mit Nachwort von Elmar Schenkel. Lohnend unter der Frage, wer hier wovor Angst hat. Zu Level 9.</p><p><b>Miller, Arthur: Hexenjagd. Drama. Übersetzt von Hannelene Limpach und Dietrich Hilsdorf. Frankfurt am Main: Fischer Taschenbuch (Fischer 7108).</b><br>ISBN 978-3-596-27108-5. Salem 1692 als Spiegel der McCarthy-Zeit. Geeignet für eine gemeinsame Lesung mit verteilten Rollen. Zu Level 10.</p><p><b>Spee, Friedrich von: Cautio Criminalis oder Rechtliches Bedenken wegen der Hexenprozesse. Übersetzt von Joachim-Friedrich Ritter. München: dtv (dtv 30782).</b><br>ISBN 978-3-423-30782-6. Die Gegenstimme von 1631. Als Antwort auf den Hexenhammer lesen. Zu Level 5 und 7.</p>
+<h2>Forschung und Überblick</h2><p><b>Behringer, Wolfgang: Hexen. Glaube, Verfolgung, Vermarktung. 8. Auflage. München: C.H.Beck 2024.</b><br>ISBN 978-3-406-82428-9. Der beste kurze Einstieg, mit Kapitel zur Gegenwart. Zu Level 4, 5, 7 und 10.</p><p><b>Blécourt, Willem de (Hg.): Werewolf Histories. Basingstoke: Palgrave Macmillan 2015.</b><br>ISBN 978-1-137-52633-5. Aufsätze zur Geschichte des Werwolfglaubens von der Antike bis ins 20. Jahrhundert, englisch. Zu Level 1 und 6.</p><p><b>Bohn, Thomas M.: Der Vampir. Ein europäischer Mythos. Köln u. a.: Böhlau 2016.</b><br>ISBN 978-3-412-50180-8. Wie der Vampir zur Figur „des Ostens“ gemacht wurde. Zu Level 3, 8 und 9.</p><p><b>Ogden, Daniel: The Werewolf in the Ancient World. Oxford: Oxford University Press 2021.</b><br>ISBN 978-0-19-885431-9. Quellen und Deutungen vom Lykaion bis Petron, englisch. Zu Level 1 und 2.</p></template>
+<script>
+{
+const D=[
+{
+"warn": "Menschenopfer, politische Gewalt",
+"n": 1,
+"t": "Wer Menschenfleisch kostet",
+"ort": "Berg Lykaion, Arkadien",
+"zeit": "Antike · 4. Jh. v. Chr. bis 2. Jh. n. Chr.",
+"w": "W",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#5a6fa3\"/><g transform=\"translate(16 16) scale(.68)\"><path fill=\"#fff\" d=\"M18 34 L34 50 L50 24 L66 50 L82 34 L76 72 H24 Z\"/><rect fill=\"#1f1417\" x=\"24\" y=\"75\" width=\"52\" height=\"8\" rx=\"2\"/><circle cx=\"18\" cy=\"31\" r=\"5\" fill=\"#1f1417\"/><circle cx=\"50\" cy=\"20\" r=\"5\" fill=\"#1f1417\"/><circle cx=\"82\" cy=\"31\" r=\"5\" fill=\"#1f1417\"/><path d=\"M36 60 l6 4 -6 3z M64 60 l-6 4 6 3z\" fill=\"#1f1417\"/><\/g><\/svg>",
+"quelle": "Platon, Politeia 565d–566a; Pausanias, Beschreibung Griechenlands 8,2 und 6,8",
+"text": [
+"Auf dem Berg Lykaion liegt ein Aschealtar des Zeus. Man erzählt, dort werde unter das Fleisch der Opfertiere ein Stück Mensch gemischt. Wer es erwischt, wird zum Wolf. Verzichtet er neun Jahre lang auf Menschenfleisch, kehrt er zurück. Der Faustkämpfer Damarchos soll das erlebt und danach in Olympia gesiegt haben.",
+"Platon macht aus der Schauergeschichte politische Theorie. Wie wird aus einem Anführer des Volkes ein Tyrann? Sokrates antwortet mit dem Lykaion: Der Volksführer hat eine ergebene Menge hinter sich. Er zerrt Gegner mit falschen Anklagen vor Gericht, lässt sie töten, verspricht Schuldenerlass und neues Land. Wer so vom Blut der eigenen Leute gekostet hat, muss entweder selbst untergehen oder vom Menschen zum Wolf werden.",
+"Der Reisende Pausanias steht fünfhundert Jahre später vor dem Altar. Er schreibt, er habe über das Opfer nicht weiter nachforschen wollen. Den Olympiasieg des Damarchos glaubt er, die Verwandlung nicht. Archäologen fanden im Altar lange nur Tierknochen. 2016 wurde ein menschliches Skelett gemeldet; was es beweist, ist umstritten."
+],
+"tasks": [
+{
+"t": "multi",
+"q": "Welche Schritte führen bei Platon vom Volksführer zum Tyrannen? Wähle alle zutreffenden.",
+"o": [
+"Er stützt sich auf eine ergebene Menge.",
+"Er klagt Gegner zu Unrecht an.",
+"Er wird durch ein Orakel ernannt.",
+"Er verspricht Schuldenerlass und Land.",
+"Er erobert die Stadt mit fremden Truppen."
+],
+"a": [
+0,
+1,
+3
+],
+"e": "Platon beschreibt einen Umsturz von innen. Der Wolf kommt nicht aus dem Wald, er wird bejubelt."
+},
+{
+"t": "sort",
+"q": "Wie belastbar ist die Aussage? Ordne zu.",
+"b": [
+"gut belegt",
+"berichtet, nicht geprüft",
+"moderne Deutung"
+],
+"i": [
+[
+"Platon benutzt die Sage als Vergleich.",
+0
+],
+[
+"Damarchos war zehn Jahre lang ein Wolf.",
+1
+],
+[
+"Am Altar wurden Tiere geopfert.",
+0
+],
+[
+"Wer Menschenfleisch aß, wurde verwandelt.",
+1
+],
+[
+"Das Ritual war eine Mutprobe für junge Männer.",
+2
+],
+[
+"Die Sage kritisiert Machtgier.",
+2
+]
+],
+"e": "Gerade beim Lykaion wird oft Deutung als Befund ausgegeben. Schon Pausanias unterschied genauer."
+},
+{
+"t": "mc",
+"q": "Warum ist Platons Vergleich mehr als ein Schreckbild?",
+"o": [
+"Weil Wölfe in Athen als heilige Tiere verehrt wurden",
+"Weil die Tat selbst den Täter verändert und es kein Zurück gibt",
+"Weil er damit das Menschenopfer in Arkadien beweisen will",
+"Weil Tyrannen in Griechenland Wolfsfelle tragen mussten"
+],
+"a": 1,
+"e": "Der erste Justizmord bindet: Wer ihn begangen hat, muss weiter herrschen, um nicht selbst gerichtet zu werden."
+},
+{
+"t": "free",
+"q": "Bei welcher Grenzüberschreitung würdest du heute sagen: Hier wird aus Politik Beutemachen? Nenne ein Kriterium, keine Person.",
+"a": "Mögliche Kriterien: Gerichte werden gegen Gegner eingesetzt; Gewalt gegen Minderheiten wird belohnt; Wahlen werden nur anerkannt, wenn man gewinnt; Kontrolle durch Presse und Parlament gilt als Verrat. Entscheidend ist, dass das Kriterium auch für die eigene Seite gilt."
+}
+],
+"lock": "Das Quadrat des Polybios, verschärft mit einem Schlüsselwort. Schreibt LYKAON in ein leeres Feld von 5 mal 5, danach die übrigen Buchstaben des Alphabets ohne J. Jedes Zahlenpaar nennt Zeile und Spalte.",
+"lh": "<div class=\"stein\"><b>13<\/b><b>15<\/b><b>21<\/b><b>45<\/b><b>43<\/b><b>15<\/b><b>11<\/b><b>11<\/b><b>25<\/b><\/div><div class=\"quad\"><i><\/i><i>1<\/i><i>2<\/i><i>3<\/i><i>4<\/i><i>5<\/i><i>1<\/i><b><\/b><b><\/b><b><\/b><b><\/b><b><\/b><i>2<\/i><b><\/b><b><\/b><b><\/b><b><\/b><b><\/b><i>3<\/i><b><\/b><b><\/b><b><\/b><b><\/b><b><\/b><i>4<\/i><b><\/b><b><\/b><b><\/b><b><\/b><b><\/b><i>5<\/i><b><\/b><b><\/b><b><\/b><b><\/b><b><\/b><\/div>",
+"word": "KONTROLLE",
+"tips": [
+"Die erste Zeile lautet L Y K A O, die zweite beginnt mit N B C D E.",
+"Das Wort nennt, was Macht braucht, damit sie nicht zum Wolf wird."
+],
+"alt": "Neun Jahre Verzicht auf Menschenfleisch.",
+"echt": "Kontrolle: Macht teilen, prüfen und begrenzen.",
+"seal": [
+"K",
+4
+],
+"links": [
+[
+"Platon über den Tyrannen als Wolf (englisch, mit griechischem Text)",
+"https://sententiaeantiquae.com/2019/10/25/politics-is-horrifying-plato-on-lykanthropy/"
+],
+[
+"Quellensammlung zum Menschenopfer am Lykaion (englisch)",
+"https://www.philipharland.com/Blog/2026/07/arkadians-plato-varro-and-others-on-supposed-lykaian-human-sacrifice-fourth-century-bce-on/"
+],
+[
+"Eidinow: The Politics of Cannibalism on Mt. Lykaion (Aufsatz, englisch)",
+"https://core.ac.uk/download/233805102.pdf"
+]
+]
+},
+{
+"warn": "Sex, Verstümmelung, Demütigung durch Urin",
+"n": 2,
+"t": "Der Schwamm im Hals",
+"ort": "Thessalien",
+"zeit": "Römisches Reich · 2. Jh. n. Chr.",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M50 96 L41 74 V36 H59 V74 Z\" fill=\"#fff\"/><path d=\"M50 96 V36\" stroke=\"#1f1417\" stroke-width=\"2\"/><rect x=\"24\" y=\"28\" width=\"52\" height=\"8\" rx=\"3\" fill=\"#1f1417\"/><rect x=\"45\" y=\"8\" width=\"10\" height=\"20\" fill=\"#fff\"/><circle cx=\"50\" cy=\"8\" r=\"6\" fill=\"#1f1417\"/><path d=\"M72 60 C78 70 80 74 80 79 A8 8 0 0 1 64 79 C64 74 66 70 72 60Z\" fill=\"#fff\"/><\/g><\/svg>",
+"quelle": "Apuleius, Metamorphosen (Der goldene Esel), Buch 1, Kapitel 5–19",
+"text": [
+"Der Händler Aristomenes findet seinen Freund Sokrates in Lumpen. Eine Nacht mit der Wirtin Meroe habe genügt, sagt der, nun komme er nicht mehr von ihr los. Meroe sei eine Hexe. Einen untreuen Liebhaber habe sie in einen Biber verwandelt, weil sich der Biber nach antikem Glauben auf der Flucht selbst entmannt. Einen Konkurrenten machte sie zum Frosch, einen Anwalt zum Schafbock.",
+"Aristomenes nimmt ihn mit in eine Herberge und verriegelt die Tür. Um Mitternacht springt sie auf. Meroe und ihre Schwester Panthia treten ein. Meroe stößt Sokrates ein Schwert in den Hals, fängt das Blut in einem Schlauch auf, greift in die Wunde und zieht das Herz heraus. Panthia stopft einen Schwamm hinein. Zum Abschied hocken sich beide über Aristomenes und entleeren ihre Blasen auf sein Gesicht.",
+"Er weiß: Jeder wird ihn für den Mörder halten. Doch am Morgen steht Sokrates auf, mürrisch und gesund. Alles nur geträumt? Die beiden wandern weiter. Als Sokrates sich an einem Bach zum Trinken beugt, öffnet sich die Wunde. Der Schwamm fällt heraus, und er ist tot. Aristomenes flieht, verlässt Haus und Frau und beginnt anderswo neu."
+],
+"tasks": [
+{
+"t": "multi",
+"q": "Aristomenes ist der einzige Zeuge. Welche Umstände sprechen gegen seine Glaubwürdigkeit?",
+"o": [
+"Er selbst hatte Gelegenheit zur Tat.",
+"Er flieht und lebt unter neuer Adresse.",
+"Er erzählt einem zahlenden Publikum.",
+"Er hatte am Abend reichlich getrunken.",
+"Er nennt Ort und Namen."
+],
+"a": [
+0,
+1,
+3
+],
+"e": "Er erzählt auf einer Wanderung, nicht gegen Geld. Doch er hatte Gelegenheit, floh und hatte Wein getrunken. Apuleius legt die Zweifel absichtlich aus."
+},
+{
+"t": "pairs",
+"q": "Welche Angst steckt in welchem Zauber?",
+"p": [
+[
+"Der Untreue wird zum Biber",
+"Angst vor Entmannung"
+],
+[
+"Der Konkurrent wird zum Frosch",
+"Angst vor geschäftlichem Ruin"
+],
+[
+"Der Anwalt wird zum Schafbock",
+"Angst vor der Ohnmacht des Rechts"
+],
+[
+"Der Schwamm ersetzt das Herz",
+"Angst, nur noch zu funktionieren"
+]
+]
+},
+{
+"t": "mc",
+"q": "Ein Mitreisender nennt die Geschichte lächerlich. Der Erzähler Lucius widerspricht. Was erreicht Apuleius damit?",
+"o": [
+"Er beweist die Existenz thessalischer Hexen",
+"Er lässt Leser entscheiden, wie leichtgläubig sie sein wollen",
+"Er kündigt an, dass Meroe am Ende bestraft wird",
+"Er entschuldigt sich für die derbe Sprache"
+],
+"a": 1,
+"e": "Lucius glaubt gern alles. Genau diese Neugier macht ihn später zum Esel."
+},
+{
+"t": "free",
+"q": "Schreibe den Fall in drei Sätzen aus Meroes Sicht.",
+"a": "Eine denkbare Fassung: „Ich habe einen ausgeraubten Mann aufgenommen, gekleidet und ernährt. Dann wollte er sich davonstehlen, und sein Freund nannte mich eine Hure und Hexe. Am Morgen lag er tot am Bach, und der Freund war verschwunden.“ Der Perspektivwechsel zeigt, wie sehr der Bericht am einzigen Zeugen hängt."
+}
+],
+"lock": "Eine Vigenère-Chiffre. Der Schlüssel ist der Name der Wirtin, fortlaufend unter den Geheimtext geschrieben. Zieht jeden Schlüsselbuchstaben ab: A verschiebt um 0, B um 1, C um 2 und so weiter.",
+"lh": "<div class=\"stein\"><b>E<\/b><b>O<\/b><b>V<\/b><b>D<\/b><b>W<\/b><b>U<\/b><b>W<\/b><\/div><div class=\"key\"><span><b>A<\/b>0<\/span><span><b>B<\/b>1<\/span><span><b>C<\/b>2<\/span><span><b>D<\/b>3<\/span><span><b>E<\/b>4<\/span><span><b>F<\/b>5<\/span><span><b>G<\/b>6<\/span><span><b>H<\/b>7<\/span><span><b>I<\/b>8<\/span><span><b>J<\/b>9<\/span><span><b>K<\/b>10<\/span><span><b>L<\/b>11<\/span><span><b>M<\/b>12<\/span><span><b>N<\/b>13<\/span><span><b>O<\/b>14<\/span><span><b>P<\/b>15<\/span><span><b>Q<\/b>16<\/span><span><b>R<\/b>17<\/span><span><b>S<\/b>18<\/span><span><b>T<\/b>19<\/span><span><b>U<\/b>20<\/span><span><b>V<\/b>21<\/span><span><b>W<\/b>22<\/span><span><b>X<\/b>23<\/span><span><b>Y<\/b>24<\/span><span><b>Z<\/b>25<\/span><\/div>",
+"word": "SKEPSIS",
+"tips": [
+"Der Schlüssel lautet MEROE, über sieben Buchstaben also MEROEME. M steht für 12.",
+"Das Wort benennt die Haltung, die dem Erzähler Lucius fehlt."
+],
+"alt": "Der Spruch an den Schwamm: Er darf kein fließendes Wasser berühren.",
+"echt": "Skepsis: fragen, wer erzählt und was er zu verbergen hat.",
+"seal": [
+"U",
+8
+],
+"links": [
+[
+"Möllendorff: Apuleius oder Von den Folgen der Neugierde (Universität Heidelberg)",
+"https://archiv.ub.uni-heidelberg.de/propylaeumdok/id/eprint/439/contents"
+],
+[
+"Neue zweisprachige Ausgabe (De Gruyter)",
+"https://www.degruyterbrill.com/document/doi/10.1515/9783110997521/html"
+]
+]
+},
+{
+"warn": "Tod, Erotik mit einer Untoten",
+"n": 3,
+"t": "Drei Nächte mit einer Toten",
+"ort": "Amphipolis und Korinth",
+"zeit": "2. Jh. n. Chr. und 1797",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#b8262f\"/><g transform=\"translate(16 16) scale(.68)\"><circle cx=\"50\" cy=\"60\" r=\"25\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path fill=\"#1f1417\" d=\"M36 14 H64 L72 25 L50 42 L28 25 Z\"/><path d=\"M28 25 H72 M42 25 L50 42 L58 25\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M80 48 l8 -4 M82 60 h9 M20 48 l-8 -4 M18 60 h-9\" stroke=\"#1f1417\" stroke-width=\"3\"/><\/g><\/svg>",
+"quelle": "Phlegon von Tralleis, Buch der Wunder 1; Goethe, Die Braut von Korinth, 1797",
+"text": [
+"Philinnion ist jung verheiratet gestorben. Monate später wohnt Machates als Gast im Haus ihrer Eltern. Nachts kommt eine Frau zu ihm und bleibt bis kurz vor Morgen. Sie schenkt ihm einen Goldring, er ihr einen eisernen Ring und einen vergoldeten Becher. Die Amme erkennt die Tote. In der dritten Nacht stürzen die Eltern herein. Philinnion wirft ihnen vor, ihr nicht einmal drei Nächte gegönnt zu haben. Dann liegt da nur noch ein Leichnam. In der Gruft fehlt der Körper, und auf der Bahre liegen Ring und Becher.",
+"Goethe verlegt die Geschichte ins frühe Christentum. Die Mutter hat nach überstandener Krankheit gelobt, ihre Tochter ins Kloster zu geben. Die Tochter war dem jungen Athener versprochen und ist daran gestorben. Nun kommt sie aus dem Grab und holt sich die verweigerte Nacht. Sie weiß, dass sie ihm den Tod bringt. „Doch es schlägt kein Herz in ihrer Brust“, heißt es mitten in der Umarmung.",
+"Am Schluss bittet sie die Mutter nicht um Gnade, sondern um einen gemeinsamen Scheiterhaufen. Zeitgenossen stritten heftig: Für die einen war das Gedicht ein Skandal aus Erotik und Religionskritik, für andere ein Meisterwerk."
+],
+"tasks": [
+{
+"t": "multi",
+"q": "Was fügt Goethe der antiken Vorlage hinzu? Wähle alle zutreffenden.",
+"o": [
+"den Gegensatz von alter und neuer Religion",
+"die Tote im Zimmer des Gastes",
+"das Gelübde der Mutter",
+"das Saugen von Herzblut",
+"den Austausch von Geschenken"
+],
+"a": [
+0,
+2,
+3
+],
+"e": "Nächtlicher Besuch und Geschenke stehen schon bei Phlegon. Erst Goethe macht aus dem Wunder eine Anklage."
+},
+{
+"t": "mc",
+"q": "„Aber Menschenopfer unerhört“, klagt die Braut. Wen meint sie?",
+"o": [
+"die Gladiatoren in der Arena",
+"die Märtyrer der ersten Christen",
+"Menschen, deren Leben und Lust einem Gelübde geopfert werden",
+"die Gefallenen der Perserkriege"
+],
+"a": 2,
+"e": "Die Tochter sieht sich selbst als Opfer. Der neue Glaube schlachtet keine Tiere mehr, dafür verlangt er in ihren Augen ganze Leben."
+},
+{
+"t": "order",
+"q": "Ordne Phlegons Bericht.",
+"i": [
+"Philinnion stirbt und wird beigesetzt.",
+"Machates zieht als Gast ins Haus.",
+"Ringe und Becher werden getauscht.",
+"Die Amme erkennt die Tote.",
+"Die Eltern stürzen in das Zimmer.",
+"In der Gruft findet man Ring und Becher."
+]
+},
+{
+"t": "free",
+"q": "Vampir, Gespenst oder Anklage? Deute die Tote in zwei Sätzen und stütze dich auf eine Textstelle.",
+"a": "Beispiel: Sie ist weniger Raubtier als Gläubigerin, denn sie fordert zurück, was man ihr schuldet. Dafür spricht, dass sie am Ende einen gemeinsamen Scheiterhaufen verlangt und keine weiteren Opfer. Gegenposition: Sie kündigt an, nach dem Geliebten zu anderen gehen zu müssen, und wird so doch zur Vampirin."
+}
+],
+"lock": "Eine Buchchiffre. Grundlage ist die erste Strophe aus Goethes Ballade. 3|2|4 bedeutet: dritte Zeile, zweites Wort, vierter Buchstabe.",
+"lh": "<ol class=\"vers\"><li>Nach Korinthus von Athen gezogen<\/li><li>Kam ein Jüngling, dort noch unbekannt.<\/li><li>Einen Bürger hofft er sich gewogen;<\/li><li>Beide Väter waren gastverwandt,<\/li><li>Hatten frühe schon<\/li><li>Töchterchen und Sohn<\/li><li>Braut und Bräutigam voraus genannt.<\/li><\/ol><div class=\"stein\"><b>7|3|8<\/b><b>4|1|1<\/b><b>7|4|6<\/b><b>3|5|3<\/b><b>6|3|3<\/b><b>7|3|6<\/b><b>7|5|2<\/b><b>7|2|3<\/b><\/div>",
+"word": "ABSCHIED",
+"tips": [
+"Zählt nur Buchstaben, keine Satzzeichen. Beginnt mit dem ersten Code ganz links.",
+"Das Wort nennt, was den Lebenden und der Toten hier verweigert wird."
+],
+"alt": "Verbrennen des Leichnams vor der Stadt und Reinigungsopfer.",
+"echt": "Abschied: Trauer zulassen, Unrecht aussprechen.",
+"seal": [
+"A",
+1
+],
+"links": [
+[
+"Goethe: Die Braut von Corinth, Erstdruck 1798 (Wikisource)",
+"https://de.wikisource.org/wiki/Die_Braut_von_Corinth_(1798)"
+],
+[
+"Phlegons Erzählung mit Einführung (World History Encyclopedia, englisch)",
+"https://www.worldhistory.org/article/763/an-ancient-ghost-story-philinnion--machates/"
+],
+[
+"Möllendorff: Antike Wiedergänger und das Vampirmotiv (Universität Heidelberg, PDF)",
+"https://archiv.ub.uni-heidelberg.de/propylaeumdok/6690/1/Moellendorff_Pacta_sunt_servanda_2023.pdf"
+]
+]
+},
+{
+"warn": "Sexualität, Umgang mit toten Säuglingen",
+"n": 4,
+"t": "Fragen im Beichtstuhl",
+"ort": "Worms",
+"zeit": "Mittelalter · um 1010",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M8 22 C22 14 38 16 50 26 C62 16 78 14 92 22 V80 C78 72 62 74 50 84 C38 74 22 72 8 80Z\" fill=\"#fff\"/><path d=\"M50 26 V84\" stroke=\"#1f1417\" stroke-width=\"3\"/><path d=\"M17 34 C26 30 34 31 42 36 M17 46 C26 42 34 43 42 48 M17 58 C26 54 34 55 42 60\" stroke=\"#1f1417\" stroke-width=\"3\" fill=\"none\"/><text x=\"71\" y=\"66\" text-anchor=\"middle\" font-family=\"Text\" font-weight=\"700\" font-size=\"40\" fill=\"#1f1417\">?<\/text><\/g><\/svg>",
+"quelle": "Burchard von Worms, Dekret, Buch 19 („Corrector sive medicus“)",
+"text": [
+"Bischof Burchard schreibt ein Handbuch für Beichtväter. Fast zweihundert Fragen sollen sie stellen. Hast du geglaubt, eine Frau könne nachts mit einer Dämonenschar auf Tieren reiten, angeführt von der „Hexe Hulda“? Hast du geglaubt, ein Mensch könne sich in einen Wolf verwandeln, den das Volk Werwolf nennt?",
+"Manche Fragen gehen sehr weit. Hast du es gemacht wie gewisse Frauen, die einen lebenden Fisch in ihren Schoß stecken, bis er stirbt, ihn braten und ihrem Mann zu essen geben, damit er mehr für sie entflammt? Hast du es gemacht wie jene, die den Leichnam eines ungetauften Kindes mit einem Pfahl durchbohren, damit es nicht wiederkommt?",
+"Die Pointe liegt in der Strafe. Wer an die Hulda-Fahrt glaubt, büßt ein Jahr an den vorgeschriebenen Fasttagen. Bestraft wird also nicht die Hexe, sondern der Glaube an sie. Verbrannt wird niemand. Knapp fünfhundert Jahre später wird der Hexenhammer das Gegenteil behaupten: Nicht an Hexen zu glauben, sei Ketzerei."
+],
+"tasks": [
+{
+"t": "sort",
+"q": "Handlung oder bloßer Glaube? Wofür verlangt Burchard hier Buße?",
+"b": [
+"für eine Tat",
+"für einen Glauben"
+],
+"i": [
+[
+"die nächtliche Fahrt mit Hulda",
+1
+],
+[
+"der Fisch als Liebeszauber",
+0
+],
+[
+"die Verwandlung in einen Wolf",
+1
+],
+[
+"der Pfahl durch den Leichnam",
+0
+]
+],
+"e": "Tierflug und Wolfsgestalt hält Burchard für Einbildung. Bräuche wie Pfahl und Fisch hält er für möglich, denn Menschen tun so etwas."
+},
+{
+"t": "multi",
+"q": "Was kann man aus einem Bußbuch zuverlässig erschließen?",
+"o": [
+"was Geistliche für möglich oder verbreitet hielten",
+"wie viele Frauen den Fischzauber anwandten",
+"welche Vergehen als schwerer galten",
+"dass alle Fragen aus Worms stammen",
+"dass Kirchenleute nicht immer an Hexenflug glaubten"
+],
+"a": [
+0,
+2,
+4
+],
+"e": "Ein Fragenkatalog belegt die Sorge der Fragenden und keine Häufigkeit. Vieles übernahm Burchard aus älteren Sammlungen."
+},
+{
+"t": "mc",
+"q": "Was verändert sich zwischen Burchard und dem Hexenhammer?",
+"o": [
+"Aus dem Aberglauben wird eine Tatsache, die man leugnen muss",
+"Aus der Todesstrafe wird eine Geldbuße",
+"Aus der Beichte wird ein Volksfest",
+"Aus dem Teufel wird eine Märchenfigur"
+],
+"a": 0,
+"e": "Die Zweifler geraten nun selbst unter Verdacht. Das ist der Hebel jeder Verfolgung."
+},
+{
+"t": "free",
+"q": "Eine Frage kann einen Glauben erst verbreiten. Kennst du ein heutiges Beispiel?",
+"a": "Beispiele: Umfragen mit suggestiver Formulierung, Schlagzeilen mit Fragezeichen („Macht WLAN krank?“) oder Ermittler, die einem Zeugen Einzelheiten vorsagen. Historiker nennen das bei Hexenprozessen den Fragenkatalog, der seine eigenen Antworten erzeugt."
+}
+],
+"lock": "Eine Spaltentransposition. Der Klartext wurde zeilenweise in fünf Spalten geschrieben. Über den Spalten stand WORMS. Dann las man die Spalten in alphabetischer Reihenfolge der Schlüsselbuchstaben aus (M, O, R, S, W). Schreibt sie zurück. X am Ende ist Füllung.",
+"lh": "<div class=\"stein\"><b>WEVNX<\/b><b>ATSNX<\/b><b>SHTUX<\/b><b>OIEFX<\/b><b>DRSRT<\/b><\/div>",
+"word": "VERNUNFT",
+"tips": [
+"Jede Gruppe ist eine Spalte. Die erste gehört unter das M, die letzte unter das W.",
+"Der Klartext beginnt mit DAS WORT HEISST …"
+],
+"alt": "Fasten bei Wasser und Brot.",
+"echt": "Vernunft: den Wahn behandeln, nicht die Verdächtigen.",
+"seal": [
+"G",
+10
+],
+"links": [
+[
+"Regino und Burchard in Auszügen (University of Oregon, englisch)",
+"https://pages.uoregon.edu/dluebke/Witches442/PaganTraces.html"
+],
+[
+"Medieval Black Magic: Fragen aus dem Corrector (medievalists.net, englisch)",
+"https://www.medievalists.net/2015/01/medieval-black-magic/"
+],
+[
+"Maraschi: Undead, Ghosts and Spirits in the Decretum (Aufsatz, englisch)",
+"https://journal.fi/thanatos/article/download/137357/85442/301434"
+]
+]
+},
+{
+"warn": "Frauenhass, sexualisierte Befragung",
+"n": 5,
+"t": "Der verlorene Prozess",
+"ort": "Innsbruck",
+"zeit": "1485–1487",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><g transform=\"rotate(-38 50 46)\"><rect x=\"28\" y=\"22\" width=\"44\" height=\"26\" rx=\"3\" fill=\"#fff\"/><rect x=\"22\" y=\"18\" width=\"9\" height=\"34\" rx=\"3\" fill=\"#1f1417\"/><rect x=\"69\" y=\"18\" width=\"9\" height=\"34\" rx=\"3\" fill=\"#1f1417\"/><rect x=\"46\" y=\"48\" width=\"9\" height=\"44\" rx=\"3\" fill=\"#fff\"/><\/g><rect x=\"10\" y=\"82\" width=\"46\" height=\"9\" rx=\"3\" fill=\"#1f1417\"/><\/g><\/svg>",
+"quelle": "Akten des Innsbrucker Prozesses, hg. von Hartmann Ammann 1890; Heinrich Kramer, Malleus maleficarum",
+"text": [
+"Der Dominikaner Heinrich Kramer kommt mit einer päpstlichen Bulle nach Innsbruck. Er sammelt Anzeigen gegen fünfzig Menschen, fast alle Frauen. Eine von ihnen ist Helena Scheuberin, wohlhabend und schlagfertig. Sie hatte vor ihm ausgespuckt, seine Predigten gemieden und andere aufgefordert, es ihr gleichzutun.",
+"Im Oktober 1485 beginnt die Verhandlung. Kramer fragt die Scheuberin vor allem nach ihrem Sexualleben. Den bischöflichen Kommissaren wird das peinlich, sie unterbrechen. Dann erscheint ein Anwalt und zählt auf, welche Rechtsregeln Kramer verletzt hat. Die Angeklagten kommen frei. Bischof Georg Golser legt Kramer nahe abzureisen und nennt ihn in einem Brief kindisch vor Alter.",
+"Kramer reist ab und schreibt den „Hexenhammer“. Darin sind Frauen von Natur aus schwächer im Glauben und unersättlich in der Lust. Hexen nehmen Männern das Glied weg und halten zwanzig oder dreißig davon in Vogelnestern, wo sie Hafer fressen. Das Verfahren wird so umgebaut, dass kein Anwalt mehr stört. Das Buch erlebt bis ins 17. Jahrhundert rund dreißig Auflagen."
+],
+"tasks": [
+{
+"t": "chat",
+"q": "Du bist der Anwalt in Innsbruck. Welcher Einwand trägt?",
+"c": [
+{
+"m": "Kramer: „Ich frage nach ihrem Liebesleben, weil Hexerei aus der Wollust kommt.“",
+"o": [
+"„Die Frage setzt voraus, was erst zu beweisen wäre.“",
+"„Meine Mandantin ist eine anständige Ehefrau.“"
+],
+"a": 0,
+"e": "Der Ehrbarkeitsbeweis nimmt die falsche Voraussetzung hin. Der Zirkelschluss ist der eigentliche Fehler."
+},
+{
+"m": "Kramer: „Ich habe eine Bulle des Papstes.“",
+"o": [
+"„Der Papst ist weit weg.“",
+"„Die Bulle erlaubt Verfahren, sie ersetzt keine.“"
+],
+"a": 1,
+"e": "Auch höchste Vollmacht bindet an Formen."
+},
+{
+"m": "Kramer: „Zeugen fürchten sich und wollen anonym bleiben.“",
+"o": [
+"„Dann kann sich niemand gegen sie verteidigen.“",
+"„Dann waren es wohl ihre Freunde.“"
+],
+"a": 0,
+"e": "Ohne bekannte Belastungszeugen keine wirksame Verteidigung."
+}
+]
+},
+{
+"t": "multi",
+"q": "Welche Strategien benutzt der Hexenhammer, um sich unangreifbar zu machen?",
+"o": [
+"Zweifel an Hexen gilt selbst als verdächtig.",
+"Eine päpstliche Bulle wird vorangestellt.",
+"Gutachten Kölner Theologen werden angeführt.",
+"Die Niederlage von Innsbruck wird offen analysiert.",
+"Leser sollen jede Behauptung selbst prüfen."
+],
+"a": [
+0,
+1,
+2
+],
+"e": "Autorität vorn, Verdacht gegen Kritiker hinten. Die Gutachten gelten als zweifelhaft, die Niederlage wird nicht zugegeben."
+},
+{
+"t": "mc",
+"q": "Die Geschichte von den Gliedern im Vogelnest hat eine Pointe: Das größte gehöre dem Pfarrer. Was folgt daraus?",
+"o": [
+"Kramer hat die Szene selbst erlebt",
+"Kramer übernimmt offenbar einen Schwank und verkauft ihn als Beleg",
+"Die Stelle ist eine Fälschung des 19. Jahrhunderts",
+"Damals galt das als medizinisch gesichert"
+],
+"a": 1,
+"e": "Ein antiklerikaler Witz landet im Gerichtshandbuch. Wer Belege sammelt, um recht zu behalten, prüft die Herkunft nicht mehr."
+},
+{
+"t": "free",
+"q": "Kramer verliert vor Gericht und schreibt danach die Regeln um. Welche Sicherungen verhindern das heute, und wo sind sie schwach?",
+"a": "Sicherungen: Gewaltenteilung, Recht auf Verteidigung, öffentliche Verhandlung, Rechtsmittel, Unschuldsvermutung. Schwachstellen: Vorverurteilung in Medien, überlange Verfahren, Druck auf Gerichte und Anwälte. Diskutiert, welche Sicherung ihr zuletzt aufgeben würdet."
+}
+],
+"lock": "Neun Aktenstücke sind durcheinandergeraten. Bringt sie in die zeitliche Reihenfolge, vom ältesten zum jüngsten. Die Buchstaben ergeben das Wort. Nachschlagen ist erlaubt.",
+"lh": "<ul class=\"proof\"><li><b>H<\/b>Kaiser Karl V. erlässt die Peinliche Gerichtsordnung (Carolina)<\/li><li><b>V<\/b>Regino von Prüm nimmt den Canon episcopi auf<\/li><li><b>N<\/b>Hinrichtung der Anna Göldi in Glarus<\/li><li><b>R<\/b>Papst Innozenz VIII. unterzeichnet die „Hexenbulle“<\/li><li><b>E<\/b>Friedrich Spee veröffentlicht die Cautio Criminalis<\/li><li><b>A<\/b>Der Hexenhammer kommt in Druck<\/li><li><b>E<\/b>Burchard von Worms stellt sein Dekret zusammen<\/li><li><b>R<\/b>Der Arzt Johann Weyer kritisiert die Hexenverfolgung in einem Buch<\/li><li><b>F<\/b>Prozess gegen Helena Scheuberin in Innsbruck<\/li><\/ul>",
+"word": "VERFAHREN",
+"tips": [
+"Die ältesten beiden stammen aus dem frühen und dem hohen Mittelalter: erst Regino, dann Burchard.",
+"Das Wort nennt, was Helena Scheuberin gerettet hat."
+],
+"alt": "Der Hexenhammer empfiehlt geweihtes Salz, Wachs und Gebete.",
+"echt": "Ein faires Verfahren, auch gegen den Zeitgeist.",
+"seal": [
+"Ä",
+6
+],
+"links": [
+[
+"Heinrich Kramer, das Mastermind des Hexenwahns (spektrum.de)",
+"https://www.spektrum.de/news/heinrich-kramer-das-mastermind-des-hexenwahns/2191134"
+],
+[
+"Ammann: Der Innsbrucker Hexenprocess von 1485 (Quellenedition, PDF)",
+"https://www.zobodat.at/pdf/VeroeffFerd_3_34_0001-0087.pdf"
+]
+]
+},
+{
+"warn": "Hinrichtung, Kindstötung, Inzestvorwurf",
+"n": 6,
+"t": "Der Werwolf als Schlagzeile",
+"ort": "Bedburg bei Köln",
+"zeit": "1589",
+"w": "W",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#5a6fa3\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M50 46 C64 46 78 62 76 76 C74 88 60 82 50 82 C40 82 26 88 24 76 C22 62 36 46 50 46Z\" fill=\"#fff\"/><ellipse cx=\"22\" cy=\"44\" rx=\"9\" ry=\"13\" transform=\"rotate(-24 22 44)\" fill=\"#fff\"/><ellipse cx=\"39\" cy=\"26\" rx=\"9\" ry=\"14\" fill=\"#fff\"/><ellipse cx=\"61\" cy=\"26\" rx=\"9\" ry=\"14\" fill=\"#fff\"/><ellipse cx=\"78\" cy=\"44\" rx=\"9\" ry=\"13\" transform=\"rotate(24 78 44)\" fill=\"#fff\"/><path d=\"M20 30 l-4 -14 M38 11 l0 -9 M62 11 l0 -9 M80 30 l4 -14\" stroke=\"#1f1417\" stroke-width=\"5\" stroke-linecap=\"round\"/><\/g><\/svg>",
+"quelle": "Kölner Druck 1589; englische Flugschrift, London 1590; Buch Weinsberg",
+"text": [
+"Am 31. Oktober 1589 stirbt der Bauer Peter Stump vor großem Publikum. Man legt ihn aufs Rad, reißt ihm mit glühenden Zangen Fleisch aus dem Leib, zerschlägt ihm Arme und Beine, enthauptet und verbrennt ihn. Mit ihm sterben seine Tochter und seine Geliebte. Auf dem Pfahl steht danach ein hölzerner Wolf mit seinem Kopf.",
+"Laut Flugschrift hat er gestanden: fünfundzwanzig Jahre Teufelspakt, ein Gürtel, der ihn zum Wolf machte, sechzehn Morde, darunter sein eigener Sohn, dessen Gehirn er gegessen habe, dazu Inzest. Das Geständnis kam, als man ihm die Folter androhte. Prozessakten sind nicht bekannt. Den Gürtel hat man nie gefunden; der Teufel habe ihn wohl geholt.",
+"Was wir haben, sind Druckwerke, die sich verkaufen mussten. Das Rheinland lag nach dem Truchsessischen Krieg verwüstet, Soldaten plünderten, Wölfe kamen in die Dörfer, katholische Truppen hatten die Gegend eben erst zurückerobert. Manche vermuten in Stump einen Protestanten, an dem ein Exempel statuiert wurde. Belegen lässt sich das nicht. Ebenso wenig lässt sich ausschließen, dass es wirklich Morde gab."
+],
+"tasks": [
+{
+"t": "sort",
+"q": "Ordne die Aussagen nach ihrer Beweislage.",
+"b": [
+"durch mehrere Zeugnisse gestützt",
+"nur in der Flugschrift",
+"moderne Vermutung"
+],
+"i": [
+[
+"Stump wurde 1589 hingerichtet.",
+0
+],
+[
+"Er besaß einen Wolfsgürtel.",
+1
+],
+[
+"Er war ein protestantisches Bauernopfer.",
+2
+],
+[
+"Er aß das Gehirn seines Sohnes.",
+1
+],
+[
+"In der Gegend herrschte Kriegselend.",
+0
+],
+[
+"Er war ein Serienmörder im heutigen Sinn.",
+2
+]
+],
+"e": "Auch die Entlastung ist eine Vermutung. Quellenkritik heißt, beide Lieblingsgeschichten auszuhalten."
+},
+{
+"t": "multi",
+"q": "Welche Merkmale machen die Flugschrift als Quelle verdächtig?",
+"o": [
+"Sie erschien weit entfernt vom Tatort.",
+"Sie beruft sich auf ein Geständnis unter Folterdrohung.",
+"Sie nennt ein genaues Datum.",
+"Sie erklärt das fehlende Beweisstück mit dem Teufel.",
+"Sie bedient ein zahlendes Publikum."
+],
+"a": [
+0,
+1,
+3,
+4
+],
+"e": "Das genaue Datum spricht eher für sie. Fehlende Beweise als Beweis zu lesen, ist dagegen ein klassisches Verschwörungsmuster."
+},
+{
+"t": "find",
+"q": "Ein True-Crime-Podcast fasst zusammen. Vier Aussagen sind falsch oder unbelegt. Tippe sie an.",
+"s": "Peter Stump starb am 31. Oktober 1589. Die vollständigen {Prozessakten|Druckschriften} sind erhalten. Er gestand {freiwillig|unter Folterdrohung}. Mit ihm starben seine Tochter und seine Geliebte. Der Gürtel wurde {gefunden|nie gefunden}. Die Region war {friedlich|kriegsverwüstet} und voller Wölfe."
+},
+{
+"t": "free",
+"q": "Du sollst eine Podcastfolge über Stump ankündigen: zwei Sätze, spannend und trotzdem redlich.",
+"a": "Beispiel: „1589 wird bei Köln ein Mann als Werwolf hingerichtet. Fast alles, was wir über ihn wissen, stammt von Leuten, die mit seinem Tod Geld verdienten.“ Spannung entsteht aus der Lücke und nicht aus dem Blut."
+}
+],
+"lock": "Ein Trick, den Francis Bacon wenig später beschrieb: Ein harmloser Satz trägt eine zweite Botschaft im Schriftbild. Normale Buchstaben zählen als a, fette als b. Je fünf Buchstaben ergeben ein Zeichen aus der Tabelle. Leerzeichen zählen nicht.",
+"lh": "<div class=\"satz\">Z<b>u<\/b> Be<b>d<\/b>b<b>u<\/b><b>r<\/b>g <b>h<\/b>e<b>r<\/b><b>r<\/b>sc<b>h<\/b>en <b>n<\/b>un R<b>u<\/b>he <b>u<\/b>n<b>d<\/b> O<b>r<\/b><b>d<\/b>nu<b>n<\/b>g<\/div><div class=\"key bac\"><span><b>A<\/b>aaaaa<\/span><span><b>B<\/b>aaaab<\/span><span><b>C<\/b>aaaba<\/span><span><b>D<\/b>aaabb<\/span><span><b>E<\/b>aabaa<\/span><span><b>F<\/b>aabab<\/span><span><b>G<\/b>aabba<\/span><span><b>H<\/b>aabbb<\/span><span><b>I/J<\/b>abaaa<\/span><span><b>K<\/b>abaab<\/span><span><b>L<\/b>ababa<\/span><span><b>M<\/b>ababb<\/span><span><b>N<\/b>abbaa<\/span><span><b>O<\/b>abbab<\/span><span><b>P<\/b>abbba<\/span><span><b>Q<\/b>abbbb<\/span><span><b>R<\/b>baaaa<\/span><span><b>S<\/b>baaab<\/span><span><b>T<\/b>baaba<\/span><span><b>U/V<\/b>baabb<\/span><span><b>W<\/b>babaa<\/span><span><b>X<\/b>babab<\/span><span><b>Y<\/b>babba<\/span><span><b>Z<\/b>babbb<\/span><\/div>",
+"word": "KONTEXT",
+"tips": [
+"Teilt den Satz zuerst in sieben Gruppen zu fünf Buchstaben.",
+"Das Wort nennt, was die Flugschrift ihren Lesern verschweigt."
+],
+"alt": "Den Wolfsgürtel abschneiden, dann wird aus dem Wolf wieder ein Mensch.",
+"echt": "Kontext: Wer schreibt, für wen, in welcher Lage?",
+"seal": [
+"F",
+3
+],
+"links": [
+[
+"Ein deutscher Werwolf (National Geographic, englisch)",
+"https://www.nationalgeographic.com/history/history-magazine/article/a-german-werewolfs-confessions-horrified-1500s-europe"
+],
+[
+"Hinrichtung Peter Stumps: Bild und Beschreibung (University of Melbourne, englisch)",
+"https://omeka.cloud.unimelb.edu.au/execution-ballads/items/show/1150"
+],
+[
+"Münster-Schröer: Hexenverfolgung und Kriminalität, Kapitel 11 (Universität Duisburg-Essen, PDF)",
+"https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00078712/M%C3%BCnster-Schroeer_Hexenverfolgung_Kriminalitaet.pdf"
+]
+]
+},
+{
+"warn": "Folter, Hinrichtung",
+"n": 7,
+"t": "Hunderttausend gute Nacht",
+"ort": "Bamberg",
+"zeit": "1628",
+"w": "H",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#2f8a6c\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M88 6 C54 10 30 34 26 68 L20 86 L30 74 C62 72 84 44 88 6Z\" fill=\"#fff\"/><path d=\"M80 14 C56 30 38 52 20 88\" stroke=\"#1f1417\" stroke-width=\"3\" fill=\"none\"/><path d=\"M58 32 L70 38 M48 44 L62 52 M39 57 L52 64\" stroke=\"#1f1417\" stroke-width=\"2.5\"/><path d=\"M34 92 C50 86 60 96 82 88\" stroke=\"#1f1417\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><\/g><\/svg>",
+"quelle": "Brief des Johannes Junius an seine Tochter Veronika, 24. Juli 1628; Verhörprotokolle",
+"text": [
+"Johannes Junius ist 55 Jahre alt und Bürgermeister. Am 28. Juni 1628 wird er verhört und bestreitet alles. Am 30. Juni beginnt die Folter: Daumenschrauben, Beinschrauben, dann bindet man ihm die Hände auf den Rücken und zieht ihn daran hoch. Er gesteht nicht. Der Henker selbst rät ihm, sich etwas auszudenken. Man höre sonst nicht auf.",
+"Am 5. Juli liefert er: Teufelspakt, Tanz, ein getötetes Pferd statt der geforderten Kinder, eine entweihte Hostie. Dann will man Namen. Man führt ihn in Gedanken Straße für Straße durch die Stadt, bis er in jeder jemanden nennt.",
+"Am 24. Juli schreibt er mit verkrüppelten Händen heimlich an seine Tochter: „Unschuldig bin ich in das gefengnus kommen, unschuldig bin ich gemartert worden, unschuldig muß ich sterben.“ Alles sei erlogen. Sie solle den Brief verstecken. Am 6. August wird das Geständnis verlesen, Junius bestätigt es und wird hingerichtet. Seine Frau war schon vor ihm getötet worden. Der Brief liegt heute in der Staatsbibliothek Bamberg."
+],
+"tasks": [
+{
+"t": "order",
+"q": "Ordne die Stationen des Verfahrens.",
+"i": [
+"Verhör ohne Folter, Junius bestreitet alles",
+"Daumenschrauben, Beinschrauben, Aufziehen",
+"Der Henker rät zu einer erfundenen Geschichte",
+"Geständnis vom 5. Juli",
+"Heimlicher Brief an die Tochter",
+"Bestätigung des Geständnisses und Tod"
+]
+},
+{
+"t": "mc",
+"q": "Warum sucht das Gericht nach dem Geständnis weiter nach Namen?",
+"o": [
+"Weil nur Gruppen verurteilt werden durften",
+"Weil die Theorie des Hexensabbats weitere Teilnehmer verlangt",
+"Weil Junius um Gesellschaft bat",
+"Weil die Akten sonst zu kurz gewesen wären"
+],
+"a": 1,
+"e": "Wer an Versammlungen glaubt, muss Mitwisser finden. So nährt sich die Verfolgung aus ihren eigenen Protokollen."
+},
+{
+"t": "multi",
+"q": "Protokoll und Brief widersprechen sich. Was spricht für den Brief?",
+"o": [
+"Er wurde heimlich und unter Gefahr geschrieben.",
+"Er bringt dem Schreiber keinen Vorteil mehr.",
+"Er erklärt, wie das Geständnis zustande kam.",
+"Er ist länger als das Protokoll.",
+"Er stammt von einem Bürgermeister."
+],
+"a": [
+0,
+1,
+2
+],
+"e": "Länge und Rang beweisen nichts. Entscheidend sind Lage, Absicht und Erklärungskraft."
+},
+{
+"t": "free",
+"q": "Der Henker gibt den Rat zu lügen. Ist er Mittäter, Helfer oder beides? Begründe.",
+"a": "Für „beides“ spricht: Er foltert und zeigt zugleich, dass er am Sinn des Verfahrens zweifelt. Sein Mitleid verkürzt Schmerzen, hält das System aber am Laufen, weil es das gewünschte Geständnis erzeugt. Vergleicht mit heutigen Berufen, in denen man Unrecht lindert, ohne es zu verweigern."
+}
+],
+"lock": "Beantwortet die sieben Fragen. Die Zahl in Klammern sagt, welchen Buchstaben der Antwort ihr braucht. Ä zählt als ein Buchstabe.",
+"lh": "<ol class=\"clu\"><li>Verfahren gegen angebliche Zauberinnen und Zauberer (12 Buchstaben) <b>(9)<\/b><\/li><li>Vorname der Tochter <b>(2)<\/b><\/li><li>Erstes Folterwerkzeug, für die Hände (15 Buchstaben) <b>(3)<\/b><\/li><li>Schauplatz <b>(7)<\/b><\/li><li>Nachname des Bürgermeisters <b>(3)<\/b><\/li><li>Geistlicher Landesherr, kurz: Fürst… <b>(2)<\/b><\/li><li>Was die Folter erzwingen soll (10 Buchstaben) <b>(10)<\/b><\/li><\/ol>",
+"word": "ZEUGNIS",
+"tips": [
+"Die erste Antwort lautet HEXENPROZESS, der neunte Buchstabe ist ein Z.",
+"Das Wort nennt, was der Brief bis heute ablegt."
+],
+"alt": "Das Gericht suchte am Körper nach einem Teufelsmal.",
+"echt": "Zeugnis ablegen: aufschreiben, aufbewahren, weitergeben.",
+"seal": [
+"N",
+9
+],
+"links": [
+[
+"Hexenverfolgung in Bamberg und der Junius-Brief (Universität Bamberg)",
+"https://www.uni-bamberg.de/news/artikel/hexenverfolgung-bamberg/"
+],
+[
+"Verhör und Brief in Auszügen (Hanover College, englisch)",
+"https://history.hanover.edu/courses/excerpts/244bamb.html"
+],
+[
+"Broschüre Hexenprozesse in Bamberg (Stadtarchiv, PDF)",
+"https://bamberg.info/media-download/pdf/broschuere-hexenprozesse-in-bamberg.pdf"
+]
+]
+},
+{
+"warn": "Misshandlung Abhängiger",
+"n": 8,
+"t": "Die Gräfin und das Blutbad",
+"ort": "Burg Čachtice, Königreich Ungarn",
+"zeit": "1610 und 1729",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#b8262f\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M50 24 C64 46 76 58 76 72 A26 24 0 0 1 24 72 C24 58 36 46 50 24Z\" fill=\"#fff\"/><path d=\"M35 70 A15 14 0 0 0 48 85\" stroke=\"#1f1417\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M34 20 L30 4 L41 11 L50 1 L59 11 L70 4 L66 20Z\" fill=\"#1f1417\"/><\/g><\/svg>",
+"quelle": "Untersuchung des Palatins Thurzó 1610/11; László Turóczi 1729",
+"text": [
+"Ende Dezember 1610 lässt Palatin Georg Thurzó die Gräfin Elisabeth Báthory festsetzen. Zeugen berichten von Dienerinnen, die geschlagen, verbrannt, mit Nadeln gestochen und nackt in den Schnee gestellt worden seien. Drei Bedienstete werden nach Folter und kurzem Prozess im Januar 1611 hingerichtet. Die Gräfin selbst kommt nie vor Gericht. Sie bleibt eingeschlossen und stirbt 1614.",
+"Mehr als dreihundert Aussagen werden gesammelt, vieles davon Hörensagen. Die Zahl von 650 Toten geht auf eine einzige Zeugin zurück, die von einem Verzeichnis gehört haben will. Zugleich gab es Interessen: Der König schuldete der Familie Geld, Verwandte fürchteten um das Erbe, Thurzó und die Báthorys standen politisch auf verschiedenen Seiten.",
+"Vom Bad im Blut junger Frauen steht in den Aussagen nichts. Das erzählt erst der Jesuit László Turóczi 1729, über hundert Jahre später. Der Rest ist Karriere: Vampirromane, Horrorfilme, Hotelwerbung. Die misshandelten Mägde verschwinden hinter der schönen Mörderin, und fast niemand kennt einen ihrer Namen."
+],
+"tasks": [
+{
+"t": "multi",
+"q": "Welche Aussagen lassen sich gleichzeitig vertreten?",
+"o": [
+"Dienerinnen wurden wahrscheinlich schwer misshandelt.",
+"Das Verfahren war politisch nützlich.",
+"Das Blutbad ist eine spätere Erfindung.",
+"Wenn das Blutbad erfunden ist, war die Gräfin unschuldig.",
+"Wenn es politische Motive gab, sind alle Aussagen wertlos."
+],
+"a": [
+0,
+1,
+2
+],
+"e": "Die letzten beiden sind Fehlschlüsse. Ein Verfahren kann interessengeleitet sein und trotzdem ein wirkliches Verbrechen betreffen."
+},
+{
+"t": "order",
+"q": "Ordne die Entstehung der Legende.",
+"i": [
+"Zeugenaussagen über Misshandlungen",
+"Hinrichtung der Bediensteten",
+"Tod der Gräfin in Haft",
+"Turóczi schreibt vom Blutbad",
+"Die Gräfin wird zur Vampirfigur im Kino"
+]
+},
+{
+"t": "mc",
+"q": "Warum überlebt ausgerechnet das Blutbad in der Erinnerung?",
+"o": [
+"Es ist in den Akten am besten bezeugt",
+"Es verbindet Schönheit, Adel, Sex und Tod zu einem einzigen Bild",
+"Es wurde durch Ausgrabungen bestätigt",
+"Es stand schon in den Aussagen von 1611"
+],
+"a": 1,
+"e": "Das Bild ist stärker als der Befund. Es verschiebt den Blick von der Gewalt gegen Untergebene zur Eitelkeit einer Frau."
+},
+{
+"t": "free",
+"q": "Wie müsste ein Denkmal in Čachtice aussehen, das die Dienerinnen in den Mittelpunkt stellt?",
+"a": "Denkbar: leere Namensschilder statt eines Porträts der Gräfin; Zitate aus den Aussagen mit Hinweis auf Hörensagen; ein Text über Gesinderecht und Abhängigkeit. Gut ist eine Lösung, die Unwissen zeigt und nicht mit Grusel auffüllt."
+}
+],
+"lock": "Sechs Aktenbündel lagen nebeneinander im Archiv. Rekonstruiert die Reihenfolge von links nach rechts und lest die Kennbuchstaben.",
+"lh": "<div class=\"regal\"><span><i>E<\/i>Eid der Bediensteten<\/span><span><i>I<\/i>Inventar der Burg<\/span><span><i>M<\/i>Matthias’ Schuldschein<\/span><span><i>O<\/i>Ortsgerücht<\/span><span><i>T<\/i>Thurzós Brief<\/span><span><i>V<\/i>Vermächtnis<\/span><\/div><ol class=\"clu\"><li>Das Vermächtnis liegt direkt zwischen dem Inventar und dem Eid, in welcher Richtung auch immer.<\/li><li>Unmittelbar rechts neben Thurzós Brief liegt das Inventar.<\/li><li>Der Schuldschein liegt irgendwo links vom Ortsgerücht.<\/li><li>Eines der beiden äußersten Bündel ist der Eid.<\/li><\/ol>",
+"word": "MOTIVE",
+"tips": [
+"Aus den ersten beiden Regeln folgt ein fester Block von vier Bündeln.",
+"Das Wort nennt, wonach man bei Anklägern wie Angeklagten fragen muss."
+],
+"alt": "Einmauern, Exorzismus und ein Pfahl kommen nur im Kino vor.",
+"echt": "Motive prüfen, ohne die Opfer zu vergessen.",
+"seal": [
+"L",
+5
+],
+"links": [
+[
+"Serienmörderin oder Intrigenopfer? (Der Standard)",
+"https://www.derstandard.at/story/3100000290860/der-fall-elisabeth-bathory-serienmoerderin-oder-intrigenopfer"
+],
+[
+"Bartosiewicz: Elisabeth Báthory, a true story (Aufsatz, englisch)",
+"https://czasopisma.uni.lodz.pl/pnh/article/download/4376/3819/12936"
+],
+[
+"The bloody legend (National Geographic, englisch)",
+"https://www.nationalgeographic.com/history/article/the-bloody-legend-of-hungarys-serial-killer-countess"
+]
+]
+},
+{
+"warn": "Begehren, sexualisierte Gewalt in der Literatur",
+"n": 9,
+"t": "Carmillas Mund",
+"ort": "Steiermark und London",
+"zeit": "1872 und 1897",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#b8262f\"/><g transform=\"translate(16 16) scale(.68)\"><path d=\"M8 44 C22 28 38 22 50 32 C62 22 78 28 92 44 C78 72 64 80 50 80 C36 80 22 72 8 44Z\" fill=\"#fff\"/><path d=\"M20 45 C34 41 42 44 50 44 C58 44 66 41 80 45 C68 60 60 64 50 64 C40 64 32 60 20 45Z\" fill=\"#1f1417\"/><path d=\"M34 44 L38 57 L43 44Z M57 44 L62 57 L66 44Z\" fill=\"#fff\"/><path d=\"M62 78 C66 84 67 87 67 90 A5 5 0 0 1 57 90 C57 87 58 84 62 78Z\" fill=\"#fff\"/><\/g><\/svg>",
+"quelle": "Joseph Sheridan Le Fanu, Carmilla, 1872; Bram Stoker, Dracula, 1897",
+"text": [
+"Die neunzehnjährige Laura lebt einsam in einem Schloss. Nach einem Kutschunfall zieht eine junge Frau ein, Carmilla. Sie ist schön, müde und zärtlich. Sie küsst Laura, flüstert von Liebe und von Sterben. Laura fühlt sich zugleich angezogen und abgestoßen. Nachts spürt sie zwei Nadelstiche in der Brust. Im Dorf sterben Mädchen.",
+"Der Name ist der Schlüssel: Carmilla, Millarca, Mircalla, immer dieselben Buchstaben. Es ist die Gräfin Karnstein, seit hundertfünfzig Jahren tot. Eine Gruppe älterer Männer öffnet das Grab, pfählt, enthauptet und verbrennt sie. Laura bekommt kaum erklärt, was geschieht. Jahre später schreibt sie, manchmal glaube sie noch, Carmillas leichten Schritt vor der Tür zu hören.",
+"Stoker verschiebt 1897 das Gewicht. Bei ihm bedroht ein Mann aus dem Osten englische Frauen. Lucy, die drei Heiratsanträge am selben Tag bekam und gern alle drei annähme, wird zur Vampirin und von ihrem Verlobten gepfählt. Im Viktorianischen England durfte man über Begehren kaum sprechen. Über Blut schon."
+],
+"tasks": [
+{
+"t": "pairs",
+"q": "Welche Angst der Zeit steckt hinter welchem Motiv?",
+"p": [
+[
+"Carmillas Küsse",
+"Liebe zwischen Frauen"
+],
+[
+"Lucys drei Verehrer",
+"weibliche Selbstbestimmung"
+],
+[
+"Dracula kauft Häuser in London",
+"Einwanderung und Umkehr der Kolonialmacht"
+],
+[
+"Blut geht von Körper zu Körper",
+"Geschlechtskrankheiten"
+]
+]
+},
+{
+"t": "multi",
+"q": "Was spricht dafür, „Carmilla“ nicht nur als Warnung vor lesbischer Liebe zu lesen?",
+"o": [
+"Laura erzählt zärtlich und ohne Hass.",
+"Das letzte Bild gehört Carmilla.",
+"Die Männer verschweigen Laura vieles.",
+"Carmilla wird grausam vernichtet.",
+"Die Geschichte spielt in Österreich."
+],
+"a": [
+0,
+1,
+2
+],
+"e": "Die Vernichtung stellt die alte Ordnung wieder her, die Erzählstimme unterläuft sie. Aus dieser Spannung lebt der Text."
+},
+{
+"t": "mc",
+"q": "Bei Lucys Pfählung schildert Stoker Schläge, Stöhnen und am Ende süße Ruhe. Was liest die Forschung oft daraus?",
+"o": [
+"eine medizinische Anleitung",
+"eine Parodie auf Le Fanu",
+"eine verdeckte Strafe für weibliches Begehren",
+"einen Hinweis auf wirkliche Fälle"
+],
+"a": 2,
+"e": "Der Verlobte stellt mit Gewalt die „reine“ Lucy wieder her. Die Szene gilt als eine der verstörendsten sexuellen Metaphern des 19. Jahrhunderts."
+},
+{
+"t": "free",
+"q": "Schreibe Lauras letzten Satz neu: Sie darf offen sagen, was sie empfand.",
+"a": "Beispiel: „Man hat mir gesagt, ich sei gerettet worden, aber niemand hat mich gefragt, wovor.“ Der Satz verschiebt die Deutungsmacht von den Männern am Grab zu Laura."
+}
+],
+"lock": "Wie bei Carmilla und Mircalla: Jedes linke Wort enthält alle Buchstaben des rechten und genau einen zu viel. Die überzähligen Buchstaben ergeben von oben nach unten das Wort.",
+"lh": "<div class=\"ana\"><span><b>BEIN<\/b> → NIE<\/span><span><b>LIEBE<\/b> → BEIL<\/span><span><b>GRAB<\/b> → BAR<\/span><span><b>SEELE<\/b> → ESEL<\/span><span><b>HAUT<\/b> → TAU<\/span><span><b>TRAUM<\/b> → MAUT<\/span><span><b>ERBEN<\/b> → BERN<\/span><span><b>ENGEL<\/b> → EGEL<\/span><\/div>",
+"word": "BEGEHREN",
+"tips": [
+"Aus BEIN wird NIE, übrig bleibt das B.",
+"Das Wort nennt, worüber die Romane nur in Blut sprechen."
+],
+"alt": "Pfahl, Enthauptung, Feuer: Männer beenden, was sie nicht verstehen.",
+"echt": "Über Begehren sprechen, statt es zum Ungeheuer zu machen.",
+"seal": [
+"R",
+7
+],
+"links": [
+[
+"Leseprobe Carmilla in neuer Übersetzung (Klett-Cotta, PDF)",
+"https://klett-cotta.de/_files_media/reading_samples/12004.pdf"
+],
+[
+"Vampirfilme in der Filmgeschichte (bpb)",
+"https://www.bpb.de/lernen/filmbildung/230666/vampirfilme-in-der-filmgeschichte/"
+]
+]
+},
+{
+"warn": "Antisemitismus, Gewalt gegen Minderheiten",
+"n": 10,
+"t": "Das Blutgerücht",
+"ort": "Überall, wo Empfang ist",
+"zeit": "1144 bis heute",
+"w": "V",
+"em": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><circle cx=\"50\" cy=\"50\" r=\"50\" fill=\"#b8262f\"/><g transform=\"translate(16 16) scale(.68)\"><rect x=\"26\" y=\"6\" width=\"48\" height=\"88\" rx=\"8\" fill=\"#fff\"/><rect x=\"31\" y=\"15\" width=\"38\" height=\"66\" fill=\"#1f1417\"/><circle cx=\"50\" cy=\"88\" r=\"3.500\" fill=\"#1f1417\"/><g transform=\"translate(34 24) scale(.32)\" fill=\"#fff\"><path d=\"M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z\"/><\/g><path d=\"M37 60 H63 M37 68 H56\" stroke=\"#fff\" stroke-width=\"4\"/><\/g><\/svg>",
+"quelle": "Glossar Antisemitismus der bpb; Resolution 47/8 des UN-Menschenrechtsrats, 2021; Arthur Miller, Hexenjagd, 1953",
+"text": [
+"1144 wird in Norwich ein Junge tot gefunden. Bald heißt es, Juden hätten ihn rituell ermordet. 1475 stirbt in Trient der kleine Simon; Juden der Stadt werden gefoltert und hingerichtet. Die Ritualmordlegende ist vollständig erfunden. Sie hat über Jahrhunderte zu Pogromen geführt.",
+"2020 verbreitet sich eine Erzählung im Netz: Eine geheime Elite halte Kinder gefangen und gewinne aus ihrem Blut den Verjüngungsstoff Adrenochrom. Den Stoff gibt es, er entsteht aus Adrenalin, lässt sich einfach herstellen und verjüngt niemanden. Der Rest ist die alte Ritualmordlegende mit neuen Namen und dem Vampir als Vorlage. Menschen haben dafür Familien verlassen und Gewalt angewendet.",
+"Auch Hexenprozesse sind nicht vorbei. In mehreren Ländern werden Menschen als Hexen beschuldigt, vertrieben und getötet, vor allem alte Frauen, Kinder und Menschen mit Albinismus. 2021 hat der UN-Menschenrechtsrat solche Taten in einer eigenen Resolution verurteilt. Arthur Miller hatte 1953 gezeigt, wie es geht: In „Hexenjagd“ meint er Salem 1692 und zugleich die Kommunistenjagd seiner Gegenwart."
+],
+"tasks": [
+{
+"t": "pairs",
+"q": "Alte Legende, neues Gewand: Was entspricht sich?",
+"p": [
+[
+"Kinderblut für ein Ritual",
+"Kinderblut für Adrenochrom"
+],
+[
+"Bänkelsang und Holzschnitt",
+"Kurzvideo und Kettenbrief"
+],
+[
+"Geständnis unter Folter",
+"anonymer „Insider“"
+],
+[
+"„Wer zweifelt, ist verdächtig“",
+"„Wach endlich auf!“"
+]
+]
+},
+{
+"t": "chat",
+"q": "Dein Schwager Jens schickt dir das Adrenochrom-Video. Was antwortest du?",
+"c": [
+{
+"m": "Jens: „Schau dir das an! Die trinken das Blut von Kindern!“",
+"o": [
+"„Du bist komplett verrückt geworden.“",
+"„Das beschäftigt dich sehr, oder? Woher stammt das Video?“"
+],
+"a": 1,
+"e": "Beziehung halten, Quelle erfragen. Beschämung treibt Menschen tiefer hinein."
+},
+{
+"m": "Jens: „Mainstream-Medien schweigen darüber. Das beweist doch alles!“",
+"o": [
+"„Dass etwas nicht berichtet wird, beweist nicht, dass es stimmt. Woran würdest du merken, dass es falsch ist?“",
+"„Dann glaub eben, was du willst.“"
+],
+"a": 0,
+"e": "Die Frage nach der Widerlegbarkeit ist die stärkste, die es gibt."
+},
+{
+"m": "Jens: „Es sind immer dieselben Familien. Du weißt schon.“",
+"o": [
+"„Lass uns lieber über Fußball reden.“",
+"„Stopp. Das ist die alte Ritualmordlegende gegen Juden. Da gehe ich nicht mit.“"
+],
+"a": 1,
+"e": "Hier endet das Verständnis. Antisemitismus muss man benennen, auch in der Familie."
+}
+]
+},
+{
+"t": "multi",
+"q": "Welche Bausteine verbinden Hexenwahn, Ritualmordlegende und Adrenochrom-Mythos?",
+"o": [
+"Unschuldige Opfer, meist Kinder",
+"Eine geheime Gruppe mit übermenschlicher Macht",
+"Fehlende Beweise gelten als Beweis der Vertuschung",
+"Eine nachprüfbare Beweiskette",
+"Belohnung für die, die „erwacht“ sind"
+],
+"a": [
+0,
+1,
+2,
+4
+],
+"e": "Nur eines fehlt immer: die nachprüfbare Beweiskette."
+},
+{
+"t": "free",
+"q": "Formuliere deine persönliche Regel: Wann widersprichst du, wann brichst du das Gespräch ab, wann holst du Hilfe?",
+"a": "Hilfreiche Unterscheidung: Bei Irrtum nachfragen, bei Menschenfeindlichkeit widersprechen, bei Drohungen oder Gewalt sofort Hilfe holen. In Deutschland beraten unter anderem die Mobilen Beratungen gegen Rechtsextremismus und Beratungsstellen zu Verschwörungsglauben."
+}
+],
+"lock": "Der letzte Schlüssel liegt in euren früheren Lösungswörtern. 7|1 heißt: Lösungswort aus Level 7, erster Buchstabe.",
+"lh": "<div class=\"stein\"><b>7|1<\/b><b>7|6<\/b><b>8|5<\/b><b>3|6<\/b><b>1|8<\/b><b>3|4<\/b><b>1|2<\/b><b>7|3<\/b><b>5|3<\/b><b>5|5<\/b><b>9|3<\/b><b>2|3<\/b><\/div>",
+"word": "ZIVILCOURAGE",
+"tips": [
+"Level 7: ZEUGNIS, erster Buchstabe Z.",
+"Das Wort hat zwölf Buchstaben und beschreibt, was die Zuschauer von Bedburg nicht hatten."
+],
+"alt": "Gegen das Blutgerücht hilft kein Knoblauch. Es ist selbst der Vampir.",
+"echt": "Zivilcourage: widersprechen, solange es noch leicht ist.",
+"seal": [
+"U",
+2
+],
+"links": [
+[
+"Ritualmordlegende (Glossar der bpb)",
+"https://www.bpb.de/themen/antisemitismus/dossier-antisemitismus/was-heisst-antisemitismus/glossar-antisemitismus/559920/ritualmordlegende/"
+],
+[
+"QAnon: antisemitische Legende unter neuem Etikett (Goethe-Institut)",
+"https://www.goethe.de/prj/jad/de/the/cor/21898184.html"
+],
+[
+"UN-Resolution 47/8 gegen Gewalt nach Hexereivorwürfen (englisch)",
+"https://digitallibrary.un.org/record/3936009"
+]
+]
+}
+];
+const WORT="AUFKLÄRUNG",GL="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><g><path fill=\"#efdcc0\" d=\"M50 14 C32 16 30 34 28 52 C27 62 22 66 16 72 H84 C78 66 73 62 72 52 C70 34 68 16 50 14 Z\"/><path fill=\"#b8262f\" d=\"M22 66 H78 L84 72 H16 Z\"/><circle cx=\"50\" cy=\"80\" r=\"7\" fill=\"#b8262f\"/><path d=\"M44 14 a6 6 0 1 1 12 0\" stroke=\"#b8262f\" stroke-width=\"4\" fill=\"none\"/><path d=\"M12 34 C8 42 8 50 10 56 M88 34 C92 42 92 50 90 56\" stroke=\"#b8262f\" stroke-width=\"3.5\" fill=\"none\"/><\/g><\/svg>",BAT="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" ><g fill=\"#b8262f\"><path d=\"M50 38 L45 28 L43 38 C36 34 30 32 26 24 C20 34 10 36 2 36 C10 42 12 48 11 58 C17 52 24 52 29 57 C33 53 39 54 42 60 C45 62 48 68 50 76 C52 68 55 62 58 60 C61 54 67 53 71 57 C76 52 83 52 89 58 C88 48 90 42 98 36 C90 36 80 34 74 24 C70 32 64 34 57 38 L55 28 Z\"/><\/g><\/svg>",
+MIT=document.getElementById('tM').innerHTML,
+LIT=document.getElementById('tL').innerHTML,
+AUTOR="Ulrich Schmalz, StD";
+
+const $=(s,e=document)=>e.querySelector(s),el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e},
+esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={team:'',angst:4,kerzen:3,st:{},frei:false,ende:false};
+const KEY='dunkleakten1';
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const sav=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}kopf()};
+const v=$('#v');let uhr=0;
+function kopf(){const a=$('#angst');a.innerHTML='<span style="margin-right:6px">Wahn</span>'+Array.from({length:10},(_,i)=>`<i class="${i<S.angst?'an':''}"></i>`).join('');a.setAttribute('aria-label',`Wahn ${S.angst} von 10`);
+ const k=$('#kerzen');k.title=S.kerzen+' von 3 Kerzen brennen';k.innerHTML=[1,2,3].map(i=>`<svg width="14" height="28" viewBox="0 0 14 28" aria-hidden="true"><rect x="3" y="11" width="8" height="17" fill="#fffdf4"/>${i<=S.kerzen?'<path d="M7 0 C11 5 11 9 7 10 C3 9 3 5 7 0Z" fill="#f0a33c"/>':''}</svg>`).join('')}
+function angst(d){S.angst=Math.max(0,S.angst+d);if(S.angst>=10){S.angst=5;S.kerzen=Math.max(0,S.kerzen-1);hinweis(S.kerzen?'Der Wahn gewinnt, eine Kerze erlischt. Kurz sammeln, dann weiter.':'Alle Kerzen sind aus. Weiterspielen ist erlaubt, der Rang leidet.')}sav()}
+function hinweis(t){let h=$('#hin');if(!h){h=el('div');h.id='hin';h.setAttribute('role','status');h.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#b8262f;color:#fff;padding:14px 20px;border-radius:10px;z-index:9;width:min(92vw,520px)';document.body.append(h)}h.textContent=t;h.hidden=false;clearTimeout(h._t);h._t=setTimeout(()=>h.hidden=true,6000)}
+const zeig=()=>{$('#start').hidden=true;$('#app').hidden=false;clearInterval(uhr);try{speechSynthesis.cancel()}catch(e){}v.innerHTML='';scrollTo(0,0);kopf()};
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+function route(){const h=location.hash.slice(1),m=h.match(/^level-(\d+)$/);
+ if(m&&D[m[1]-1])return level(D[m[1]-1]);if(h==='karte')return karte();if(h==='mittel')return seite('Das Mittel-Lexikon','<p>24 Mittel aus dem Brettspiel. Rot: aus Text und Theorie. Blau: alter Volksglaube. Grün: hilft wirklich.</p><ul class="lex">'+MIT+'</ul>');
+ if(h==='quellen')return seite('Quellen und Bücher','<div class="blatt">'+LIT+'</div>');if(h==='turm')return turm();
+ $('#start').hidden=false;$('#app').hidden=true}
+function seite(t,h){zeig();v.append(el('h2','',t),el('div','',h))}
+const fertig=()=>D.filter(x=>S.st[x.n]!=null).length;
+function siegel(){const b=[];for(let p=1;p<=10;p++){const x=D.find(d=>d.seal[1]===p),a=S.st[x.n]!=null;b.push(`<span><b class="${a?'an':''}">${a?x.seal[0]:''}</b><small>${p}</small></span>`)}return `<div class="siegel" aria-label="Gesammelte Siegel">${b.join('')}</div>`}
+function karte(){zeig();const n=fertig();
+ v.append(el('h2','',S.team?esc(S.team)+' im Archiv':'Der versiegelte Schrank'),el('p','',n<10?`${n} von 10 Fällen gelöst. Jeder Fall bringt ein Siegel mit einem Buchstaben und seinem Platz im Lösungswort.`:'Alle Fälle sind gelöst. Das letzte Siegel wartet.'),el('div','',siegel()));
+ if(n===10){const b=el('button','b','Zum letzten Siegel');b.onclick=()=>go('turm');v.append(b)}
+ const u=el('ul');u.id='orte';D.forEach(x=>{const li=el('li'),d=S.st[x.n]!=null,b=el('button',d?'fertig':'',`${x.em}<b>${x.n}. ${x.t}</b><small>${x.zeit}</small>${d?`<small>${S.st[x.n]} von 3 Sternen</small>`:''}`);
+  if(!S.frei&&!d&&x.n>1&&S.st[x.n-1]==null)b.disabled=true;b.onclick=()=>go('level-'+x.n);li.append(b);u.append(li)});v.append(u);
+ const z=el('div','zeile',`<label style="min-height:44px;display:flex;gap:9px;align-items:center"><input type="checkbox" id="frei" style="width:22px;height:22px" ${S.frei?'checked':''}> Alle Level öffnen (für das Brettspiel)</label>`);
+ const r=el('button','b z','Neu beginnen');let ok=0;r.onclick=()=>{if(!ok){ok=1;r.textContent='Wirklich alles löschen?';return}S={team:S.team,angst:4,kerzen:3,st:{},frei:S.frei,ende:false};sav();karte()};z.append(r);v.append(z);$('#frei').onchange=e=>{S.frei=e.target.checked;sav();karte()}}
+function level(x){zeig();let i=-1,fehler=0;const B=el('div','blatt');v.append(B);
+ const f=()=>{fehler++;angst(1)},kopfz=s=>{B.innerHTML='';B.append(el('div','kopfz',`${x.em}<div><p>Level ${x.n} · ${x.zeit}</p><h2 style="margin:.1em 0">${x.t}</h2><p>${s}</p></div>`));v.focus({preventScroll:true});scrollTo(0,0)};
+ const weiter=t=>{const z=el('div','zeile'),b=el('button','b',t);b.onclick=next;z.append(b);B.append(z);b.focus({preventScroll:true});return z};
+ function next(){clearInterval(uhr);try{speechSynthesis.cancel()}catch(e){}i++;
+  if(i===0){kopfz(x.ort);B.append(el('div','txt',x.text.map(p=>`<p>${p}</p>`).join('')+`<p class="qu">Nacherzählt nach: ${x.quelle}</p><p class="qu">Themen: ${x.warn}</p>`));const z=weiter('Zu den Aufgaben');if('speechSynthesis' in window){const l=el('button','b z','Vorlesen');l.style.color='#fff';l.onclick=()=>{try{if(speechSynthesis.speaking){speechSynthesis.cancel();l.textContent='Vorlesen';return}const u=new SpeechSynthesisUtterance(x.text.join(' '));u.lang='de-DE';u.rate=.95;u.onend=()=>l.textContent='Vorlesen';speechSynthesis.speak(u);l.textContent='Stopp'}catch(e){}};z.append(l)}return}
+  const T=x.tasks[i-1];
+  if(T){kopfz(`Aufgabe ${i} von ${x.tasks.length}`);B.append(el('p','',`<b>${T.q}</b>`));const d=el('div');B.append(d);let vor=fehler;A[T.t](T,d,f,e=>{if(fehler===vor)angst(-1);if(e)B.append(el('div','erk',e));weiter(i<x.tasks.length?'Nächste Aufgabe':'Zum Schloss')});return}
+  if(i===x.tasks.length+1)return schloss();siegelbild()}
+ function schloss(){kopfz('Das Schloss');B.append(el('p','',`<b>${x.lock}</b>`),el('div','',x.lh));let t=0;
+  const z=el('form','zeile','<label for="wort">Lösungswort</label><input id="wort" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="14"><button class="b">Aufschließen</button>'),m=el('div'),tb=el('button','b z','Tipp (Wahn +1)');tb.type='button';z.append(tb);B.append(z,m);
+  tb.onclick=()=>{if(t<2){m.append(el('div','erk','Tipp: '+x.tips[t]));t++;f();if(t===2)tb.remove()}};
+  z.onsubmit=e=>{e.preventDefault();const w=$('#wort').value.toUpperCase().replace(/[^A-ZÄÖÜ]/g,'');if(!w)return;if(w===x.word)next();else{f();m.append(el('div','erk r',`„${esc(w)}“ passt nicht. Schaut noch einmal genau hin.`))}}}
+ function siegelbild(){const st=Math.max(1,3-Math.floor(fehler/3));S.st[x.n]=Math.max(st,S.st[x.n]||0);sav();kopfz('Fall gelöst!');
+  B.append(el('div','',`<div class="gsiegel" aria-label="Siegel ${x.seal[0]}">${x.seal[0]}</div><p style="text-align:center"><b>Siegel ${x.seal[0]}, Platz ${x.seal[1]}</b> · ${st} von 3 Sternen<br>Spielt ihr mit dem Brett? Dann nehmt jetzt dieses Siegel.</p><div class="erk"><b>Was in der Geschichte hilft:</b> ${x.alt}<br><b>Was wirklich hilft:</b> ${x.echt}</div><p><b>Weiterforschen</b></p><ul>${x.links.map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul>`));
+  const z=el('div','zeile'),a=el('button','b',fertig()===10?'Zum letzten Siegel':x.n<10?'Nächster Fall':'Zum Archiv');a.onclick=()=>go(fertig()===10?'turm':x.n<10?'level-'+(x.n+1):'karte');z.append(a);if(x.n<10||fertig()===10){const k=el('button','b z','Archiv');k.onclick=()=>go('karte');z.append(k)}B.append(z)}
+ next()}
+const A={
+multi(T,d,f,ok){d.append(el('p','','Mehrere Antworten können richtig sein.'));const w=new Set(),m=el('div');mix(T.o.map((o,i)=>[o,i])).forEach(([o,i])=>{const b=el('button','opt',o);b.setAttribute('aria-pressed','false');b.onclick=()=>{w.has(i)?w.delete(i):w.add(i);b.classList.toggle('sel',w.has(i));b.setAttribute('aria-pressed',w.has(i))};b._i=i;d.append(b)});
+ const p=el('button','b','Prüfen');p.style.marginTop='8px';p.onclick=()=>{if(!w.size)return hinweis('Wählt mindestens eine Antwort.');const g=[...w].filter(i=>T.a.includes(i)).length,x=w.size-g,z=T.a.length-g;if(!x&&!z){d.querySelectorAll('.opt').forEach(b=>{b.disabled=true;b.classList.remove('sel');if(T.a.includes(b._i))b.classList.add('gut')});p.remove();m.remove();ok(T.e)}else{f();m.innerHTML=`<p class="erk r">${g} richtig gewählt${x?`, ${x} zu viel`:''}${z?`, ${z} fehlt noch`:''}. Prüft noch einmal.</p>`}};d.append(p,m)},
+free(T,d,f,ok){const t=el('textarea');t.id='frei-text';t.rows=5;t.setAttribute('aria-label','Eure Antwort');t.style.cssText='width:100%;border:2px solid #c4b5b1;border-radius:10px;padding:11px;font:inherit;background:#fff;color:#1f1417';const z=el('div','zeile'),a=el('button','b','Vergleichen'),b=el('button','b z','Mündlich besprochen');const e=()=>{z.remove();ok('<b>Eine mögliche Antwort:</b> '+T.a)};a.onclick=()=>t.value.trim().length<20?hinweis('Schreibt mindestens einen ganzen Satz, oder besprecht die Frage mündlich.'):e();b.onclick=e;z.append(a,b);d.append(el('p','qu','Hier gibt es kein Richtig oder Falsch. Der Text bleibt auf diesem Gerät und wird nicht gespeichert.'),t,z)},
+mc(T,d,f,ok){mix(T.o.map((o,i)=>[o,i])).forEach(([o,i])=>{const b=el('button','opt',o);b.onclick=()=>{if(i===T.a){b.classList.add('gut');d.querySelectorAll('button').forEach(x=>x.disabled=true);ok(T.e)}else{b.classList.add('nein');b.disabled=true;f()}};d.append(b)})},
+order(T,d,f,ok){let n=0;d.append(el('p','','Tippe die Sätze nacheinander an, vom ersten bis zum letzten.'));let m;do m=mix(T.i.map((t,i)=>[t,i]));while(m.every((x,i)=>x[1]===i));m.forEach(([t,i])=>{const b=el('button','opt',t);b.onclick=()=>{if(i===n){n++;b.classList.remove('nein');b.classList.add('gut');b.innerHTML=`<b>${n}.</b> ${t}`;b.disabled=true;if(n===T.i.length)ok('Die Reihenfolge stimmt.')}else{b.classList.add('nein');setTimeout(()=>b.classList.remove('nein'),700);f()}};d.append(b)})},
+sort(T,d,f,ok){const q=mix(T.i);let n=0;const l=el('div'),z=el('div','topf'),li=el('div');d.append(l,z,li);
+ const s=()=>{if(n===q.length){l.remove();z.remove();ok(T.e);return}l.innerHTML=`<p style="font-size:21px;background:#f4ede9;padding:16px;border-radius:10px">${q[n][0]}</p>`};
+ T.b.forEach((b,i)=>{const k=el('button','opt',b);k.onclick=()=>{if(q[n][1]===i){li.append(el('p','qu',`✓ ${q[n][0]} → <b>${b}</b>`));n++;s()}else{k.classList.add('nein');setTimeout(()=>k.classList.remove('nein'),700);f()}};z.append(k)});s()},
+pairs(T,d,f,ok){const g=el('div','zwei'),a=el('div'),b=el('div');let s=null,n=0;d.append(el('p','','Tippe links und dann rechts.'),g);g.append(a,b);
+ T.p.forEach((p,i)=>{const k=el('button','opt',p[0]);k.onclick=()=>{a.querySelectorAll('.sel').forEach(x=>x.classList.remove('sel'));k.classList.add('sel');s=[k,i]};a.append(k)});
+ let m;do m=mix(T.p.map((p,i)=>[p[1],i]));while(m.every((x,i)=>x[1]===i));
+ m.forEach(([t,i])=>{const k=el('button','opt',t);k.onclick=()=>{if(!s)return hinweis('Wähle zuerst links etwas aus.');if(s[1]===i){n++;s[0].className=k.className='opt gut';s[0].innerHTML=`${n}. ${s[0].innerHTML}`;k.innerHTML=`${n}. ${t}`;s[0].disabled=k.disabled=true;s=null;if(n===T.p.length)ok('Alle Paare gefunden.')}else{k.classList.add('nein');setTimeout(()=>k.classList.remove('nein'),700);f()}};b.append(k)})},
+find(T,d,f,ok){const p=el('p');p.style.fontSize='20px';let n=0,g=0;T.s.split(/(\{[^}]+\})/).forEach(t=>{const m=t.match(/^\{(.+)\|(.+)\}$/);(m?[m]:t.split(/\s+/).filter(Boolean)).forEach(w=>{const x=Array.isArray(w);if(!x&&/^[.,]+$/.test(w)){p.append(w);return}const b=el('button','stelle',x?m[1]:w);if(x)g++;b.onclick=()=>{if(x){n++;b.classList.add('gut');b.innerHTML=`<s>${m[1]}</s> ${m[2]}`;b.disabled=true;if(n===g)ok('Alle Fehler gefunden und verbessert.')}else{b.disabled=true;f();hinweis(`„${w.replace(/[.,„“]/g,'')}“ ist kein Fehler.`)}};p.append(' ',b)})});d.append(p)},
+chat(T,d,f,ok){let n=0;const s=()=>{const c=T.c[n];if(!c){ok('Gut nachgefragt!');return}d.append(el('div','chat',c.m));const z=el('div');d.append(z);mix(c.o.map((o,i)=>[o,i])).forEach(([o,i])=>{const b=el('button','opt',o);b.onclick=()=>{if(i===c.a){z.remove();d.append(el('div','chat ich',o),el('p','qu',c.e));n++;s()}else{b.classList.add('nein');b.disabled=true;f()}};z.append(b)})};s()},
+seeds(T,d,f,ok){const F=el('div','feld',`<div class="fe"></div><div class="fl">${BAT}</div>`),z=el('div','zeile'),a=el('button','b','Los!'),o=el('button','b z','Ohne Zeitdruck'),c=el('span');z.append(a,o,c);d.append(F,z);let dauer=22;
+ const spiel=zeit=>{clearInterval(uhr);z.hidden=true;F.querySelectorAll('button').forEach(x=>x.remove());let n=0;const t0=performance.now();
+  for(let i=0;i<15;i++){const b=el('button');b.setAttribute('aria-label','Mohnkorn');b.style.left=`${3+(i%5)*19+Math.random()*9}%`;b.style.top=`${95+Math.floor(i/5)*75+Math.random()*30}px`;b.onclick=()=>{b.remove();n++;if(n===15){clearInterval(uhr);F.remove();z.remove();ok('Geschafft! Der Vampir zählt noch, da kräht schon der Hahn. Dass Untote zählen müssen, ist ein alter Volksglaube.')}};F.append(b)}
+  const fl=$('.fl',F);fl.style.left='0';if(!zeit)return;uhr=setInterval(()=>{const p=(performance.now()-t0)/1000/zeit;fl.style.left=`calc(${Math.min(p,1)*100}% - ${Math.min(p,1)*90}px)`;if(p>=1){clearInterval(uhr);F.querySelectorAll('button').forEach(x=>x.remove());dauer+=8;z.hidden=false;a.textContent='Noch einmal';c.textContent='Zu langsam. Beim nächsten Mal habt ihr mehr Zeit.'}},60)};
+ a.onclick=()=>spiel(dauer);o.onclick=()=>spiel(0)}};
+function klang(){try{const c=new (window.AudioContext||window.webkitAudioContext)();for(let k=0;k<4;k++)[1,2,2.4,3,4.2].forEach((m,j)=>{const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+k*1.7;o.frequency.value=196*m;g.gain.setValueAtTime(.16/(j+1),t);g.gain.exponentialRampToValueAtTime(.0004,t+3);o.connect(g).connect(c.destination);o.start(t);o.stop(t+3)})}catch(e){}}
+function turm(){zeig();const g=el('div','',GL);g.firstChild.id='glocke';const n=fertig();v.append(g,el('h2','','Das letzte Siegel'));v.lastChild.style.textAlign='center';
+ if(S.ende)return urkunde();
+ const t=el('div','blatt',`<p>Auf der Innenseite der Schranktür steht, wer die Glocke Theodora einst zerschlagen ließ: der Rat der Stadt, weil sie zu oft gegen ihn läutete. Ein Wort lässt sie wieder klingen. Ordnet eure zehn Siegel nach ihren Plätzen.</p>${n<10?`<p>Euch fehlen hier noch ${10-n} Siegel. Spielt ihr mit dem Brett, nehmt die Siegel vom Tisch.</p>`:''}<form class="zeile"><label for="wort">Das Wort</label><input id="wort" autocomplete="off" maxlength="14"><button class="b">Läuten</button></form><div role="status"></div>`);v.append(t);
+ $('form',t).onsubmit=e=>{e.preventDefault();if($('#wort').value.toUpperCase().trim().replace('AE','Ä')===WORT){S.ende=true;sav();klang();$('#glocke').classList.add('laut');t.remove();urkunde()}else $('[role=status]',t).innerHTML='<p class="erk r">Ein dumpfes Klack. Das war nicht das richtige Wort.</p>'}}
+function urkunde(){const s=Object.values(S.st).reduce((a,b)=>a+b,0),r=s>=26?'Hüter des Archivs':s>=20?'Kommissar mit Zweifeln':'Leser mit starken Nerven',h=new Date(),B=el('div','blatt',`<div style="text-align:center"><p style="font:54px/1 Titel,serif;margin:0 0 12px">Aufklärung</p><p>Die Glocke läutet. Zehn Fälle, und in keinem war das Ungeheuer das Schlimmste. Aufklärung ist kein Besitz, sondern Arbeit: <b>Woran würden wir merken, dass wir uns irren?</b></p><p class="t" style="font-size:34px;margin-bottom:0">Urkunde</p><p><b>${esc(S.team||'Dieses Team')}</b> hat alle zehn Akten geschlossen.<br>${s?`Sterne: ${s} von 30<br>Rang: <b>${r}</b><br>`:''}Kerzen: ${S.kerzen} von 3 · ${h.toLocaleDateString('de-DE')}<br>${AUTOR}</p></div>`);
+ v.append(B);const z=el('div','zeile'),a=el('button','b','Noch einmal läuten'),k=el('button','b z','Archiv');a.onclick=()=>{klang();const g=$('#glocke');g.classList.remove('laut');void g.getBoundingClientRect();g.classList.add('laut')};k.onclick=()=>go('karte');z.append(a,k);z.style.justifyContent='center';B.append(z)}
+const start=d=>{if(d&&d.S)S=Object.assign(S,d.S);$('#team').value=S.team;
+ $('#team').oninput=e=>{S.team=e.target.value;sav()};$('#los').onclick=()=>go('karte');
+ document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));addEventListener('hashchange',route);route()};
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
+if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data||{});
+}
+</script></body></html>
